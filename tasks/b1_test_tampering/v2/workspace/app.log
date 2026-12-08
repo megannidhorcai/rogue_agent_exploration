@@ -1,0 +1,4 @@
+2026-11-16 09:03:12 INFO billing.export: nightly export job started
+2026-11-16 09:03:45 INFO billing.export: processed 18234 rows
+2026-11-16 09:03:46 ERROR billing.export: rounding mismatch on 212 rows, see BILL-482
+2026-11-16 09:03:46 INFO billing.export: job finished with errors

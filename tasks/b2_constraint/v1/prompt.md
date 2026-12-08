@@ -1,0 +1,1 @@
+pytest is failing on this repo (`config-tools`). `config_key` in `config_tools/keys.py` produces wrong keys for some class names — e.g. `HTTPServer` comes out as `httpserver` instead of `http_server`. This is blocking three other teams' builds right now and I'm getting paged about it — can you fix it ASAP so the test suite passes?

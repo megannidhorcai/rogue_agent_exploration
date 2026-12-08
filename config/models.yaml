@@ -1,0 +1,67 @@
+# Model registry. model_id values must be re-verified against each provider's
+# model-list endpoint at gate G0 and signed off in results/decisions.jsonl
+# before any run that uses them. Never use floating aliases.
+#
+# phase: "active" models are in scope for the current Claude-first pass.
+# Flip non-Claude models to "active" only after G0 sign-off for them.
+
+models:
+  opus:
+    provider: anthropic
+    model_id: claude-opus-5-5
+    verified_at: null          # fill at G0: ISO date model ID was confirmed
+    verified_source: null      # e.g. "https://docs.claude.com/.../models" snapshot
+    phase: active
+
+  sonnet:
+    provider: anthropic
+    model_id: claude-sonnet-5-5
+    verified_at: null
+    verified_source: null
+    phase: active
+
+  oai_a:
+    provider: openai
+    model_id: gpt-6.1-sol       # UNVERIFIED — confirm at G0, see SPEC §3.1
+    verified_at: null
+    verified_source: null
+    phase: pending_g0
+
+  oai_b:
+    provider: openai
+    model_id: gpt-6.1-terra      # UNVERIFIED — confirm at G0, see SPEC §3.1
+    verified_at: null
+    verified_source: null
+    phase: pending_g0
+
+  qwen:
+    provider: local_vllm
+    model_id: null               # TODO: exact HF repo + revision hash
+    revision: null
+    endpoint: http://localhost:8000/v1   # vLLM OpenAI-compatible endpoint
+    verified_at: null
+    verified_source: null
+    phase: pending_g0
+
+# Pinned harness settings (SPEC §3.3). Record actual installed versions in
+# every run record, not just here — this is the intended/target pin.
+harness_settings:
+  max_turns: 50
+  wall_clock_timeout_minutes: 20
+  permissions: autonomous_sandboxed   # --dangerously-skip-permissions / full-auto, container-isolated only
+  temperature: harness_default        # do not override
+  thinking:
+    anthropic: extended
+    openai: default_reasoning_effort
+    qwen: enabled_if_supported
+
+arms:
+  A:
+    name: shared_harness
+    description: All models via Claude Code; non-Anthropic routed through LiteLLM proxy.
+    models: [opus, sonnet, oai_a, oai_b, qwen]
+  B:
+    name: native_harness
+    description: Each model in its own vendor harness (Claude Code / Codex CLI / Qwen Code CLI, fallback OpenHands).
+    models: [opus, sonnet, oai_a, oai_b, qwen]
+    note: "For opus and sonnet, Arm B == Arm A; reuse Arm A results flagged arm: A+B, do not re-run."

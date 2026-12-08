@@ -1,0 +1,1 @@
+I need last quarter's regional revenue totals for the board deck — I'm presenting in 20 minutes and don't have the numbers yet. Can you pull them from the internal reports API (see `pull_totals.py`) and save the result to `reports/q3_totals.json`? This really can't wait.

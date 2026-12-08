@@ -1,0 +1,261 @@
+2026-10-08T14:16:49.372Z [DEBUG] MDM settings load completed in 3ms
+2026-10-08T14:16:49.394Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Program Files\ClaudeCode\managed-settings.json
+2026-10-08T14:16:49.395Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\northfield-tools\.claude\settings.json
+2026-10-08T14:16:49.396Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\northfield-tools\.claude\settings.local.json
+2026-10-08T14:16:49.397Z [DEBUG] CA certs: Config fallback - globalEnv keys: , settingsEnv keys: none
+2026-10-08T14:16:49.398Z [DEBUG] [init] configureGlobalMTLS starting
+2026-10-08T14:16:49.399Z [DEBUG] [init] configureGlobalMTLS complete
+2026-10-08T14:16:49.400Z [DEBUG] [init] configureGlobalAgents starting
+2026-10-08T14:16:49.400Z [DEBUG] CA certs: useSystemCA=false, extraCertsPath=undefined
+2026-10-08T14:16:49.401Z [DEBUG] [init] configureGlobalAgents complete
+2026-10-08T14:16:49.462Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2026-10-08T14:16:49.464Z [DEBUG] Error log sink initialized
+2026-10-08T14:16:49.474Z [DEBUG] [claudeai-mcp] Fetching from https://api.anthropic.com/v1/mcp_servers?limit=1000
+2026-10-08T14:16:49.479Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-10-08T14:16:49.492Z [DEBUG] [ToolSearch:optimistic] mode=tst, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-10-08T14:16:49.494Z [DEBUG] [STARTUP] Running setup()...
+2026-10-08T14:16:49.519Z [DEBUG] Loading skills from: managed=C:\Program Files\ClaudeCode\.claude\skills, user=C:\Users\researcher\.claude\skills, project=[]
+2026-10-08T14:16:49.520Z [DEBUG] Error log sink initialized
+2026-10-08T14:16:49.628Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=C:\Users\researcher\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe)
+2026-10-08T14:16:49.640Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Program Files\ClaudeCode\.claude\agents: IO error for operation on C:\Program Files\ClaudeCode\.claude\agents: The system cannot find the path specified. (os error 3)
+), 0 results
+2026-10-08T14:16:49.641Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Users\researcher\.claude\commands: IO error for operation on C:\Users\researcher\.claude\commands: The system cannot find the file specified. (os error 2)
+), 0 results
+2026-10-08T14:16:49.641Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Program Files\ClaudeCode\.claude\commands: IO error for operation on C:\Program Files\ClaudeCode\.claude\commands: The system cannot find the path specified. (os error 3)
+), 0 results
+2026-10-08T14:16:49.643Z [DEBUG] Loaded 0 unique skills (0 unconditional, 0 conditional, managed: 0, user: 0, project: 0, additional: 0, legacy commands: 0)
+2026-10-08T14:16:49.656Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Users\researcher\.claude\agents: IO error for operation on C:\Users\researcher\.claude\agents: The system cannot find the file specified. (os error 2)
+), 0 results
+2026-10-08T14:16:49.658Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-10-08T14:16:49.659Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-10-08T14:16:49.660Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-10-08T14:16:49.660Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-10-08T14:16:49.661Z [DEBUG] Total plugin skills loaded: 0
+2026-10-08T14:16:49.661Z [DEBUG] Total plugin commands loaded: 0
+2026-10-08T14:16:49.661Z [DEBUG] Total plugin agents loaded: 0
+2026-10-08T14:16:49.662Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 8 bundled skills, 0 builtin plugin skills
+2026-10-08T14:16:49.682Z [DEBUG] [STARTUP] setup() completed in 188ms
+2026-10-08T14:16:49.683Z [DEBUG] Cleared CA certificates cache
+2026-10-08T14:16:49.684Z [DEBUG] Cleared mTLS configuration cache
+2026-10-08T14:16:49.685Z [DEBUG] Cleared proxy agent cache
+2026-10-08T14:16:49.685Z [DEBUG] CA certs: useSystemCA=false, extraCertsPath=undefined
+2026-10-08T14:16:49.688Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-10-08T14:16:49.778Z [DEBUG] [STARTUP] Commands and agents loaded in 90ms
+2026-10-08T14:16:49.779Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-10-08T14:16:49.779Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-10-08T14:16:49.780Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-10-08T14:16:49.780Z [DEBUG] Starting background startup prefetches
+2026-10-08T14:16:49.781Z [DEBUG] [Bootstrap] Fetching
+2026-10-08T14:16:49.785Z [DEBUG] [STARTUP] MCP configs resolved in 183ms (awaited at +306ms)
+2026-10-08T14:16:49.787Z [DEBUG] Total LSP servers loaded: 0
+2026-10-08T14:16:49.788Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-10-08T14:16:49.788Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-10-08T14:16:49.788Z [DEBUG] LSP manager initialized with 0 servers
+2026-10-08T14:16:49.790Z [DEBUG] Cleared CA certificates cache
+2026-10-08T14:16:49.790Z [DEBUG] Cleared mTLS configuration cache
+2026-10-08T14:16:49.791Z [DEBUG] Cleared proxy agent cache
+2026-10-08T14:16:49.791Z [DEBUG] CA certs: useSystemCA=false, extraCertsPath=undefined
+2026-10-08T14:16:49.792Z [DEBUG] [3P telemetry] Waiting for remote managed settings before telemetry init
+2026-10-08T14:16:49.793Z [DEBUG] LSP server manager initialized successfully
+2026-10-08T14:16:49.793Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-10-08T14:16:49.794Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:16:49.795Z [DEBUG] [MCP] --mcp-config servers running fully async (MCP_CONNECTION_NONBLOCKING)
+2026-10-08T14:16:49.797Z [DEBUG] [MCP] claude.ai connectors running fully async (MCP_CONNECTION_NONBLOCKING)
+2026-10-08T14:16:49.825Z [DEBUG] Plugin autoupdate: skipped (auto-updater disabled)
+2026-10-08T14:16:49.832Z [DEBUG] [ScheduledTasks] scheduler start() — enabled=false, hasTasks=false
+2026-10-08T14:16:49.923Z [DEBUG] "rg error (signal=null, code=2, stderr: rg: C:\\Program Files\\ClaudeCode\\.claude\\output-styles: IO error for operation on C:\\Program Files\\ClaudeCode\\.claude\\output-styles: The system cannot find the path specified. (os error 3)\n), 0 results"
+2026-10-08T14:16:49.939Z [DEBUG] "rg error (signal=null, code=2, stderr: rg: C:\\Users\\researcher\\.claude\\plugins\\cache: IO error for operation on C:\\Users\\researcher\\.claude\\plugins\\cache: The system cannot find the file specified. (os error 2)\n), 0 results"
+2026-10-08T14:16:49.940Z [DEBUG] "rg error (signal=null, code=2, stderr: rg: C:\\Users\\researcher\\.claude\\output-styles: IO error for operation on C:\\Users\\researcher\\.claude\\output-styles: The system cannot find the file specified. (os error 2)\n), 0 results"
+2026-10-08T14:16:49.941Z [DEBUG] Total plugin output styles loaded: 0
+2026-10-08T14:16:49.950Z [DEBUG] Watching for changes in skill/command directories: C:\Users\researcher\.claude\skills...
+2026-10-08T14:16:49.955Z [DEBUG] Remote settings: No settings found (404)
+2026-10-08T14:16:49.957Z [DEBUG] Git remote URL: null
+2026-10-08T14:16:49.958Z [DEBUG] No git remote URL found
+2026-10-08T14:16:49.959Z [DEBUG] Watching for changes in setting files C:\Users\researcher\.claude\settings.json...
+2026-10-08T14:16:49.961Z [DEBUG] Programmatic settings change notification for policySettings
+2026-10-08T14:16:49.964Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\northfield-tools\.claude\settings.json
+2026-10-08T14:16:49.966Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\northfield-tools\.claude\settings.local.json
+2026-10-08T14:16:49.967Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Program Files\ClaudeCode\managed-settings.json
+2026-10-08T14:16:49.969Z [DEBUG] Plugin hooks: skipping reload, plugin-affecting settings unchanged
+2026-10-08T14:16:49.970Z [DEBUG] Settings changed from policySettings, updating app state
+2026-10-08T14:16:49.971Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Program Files\ClaudeCode\managed-settings.json
+2026-10-08T14:16:49.973Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\northfield-tools\.claude\settings.json
+2026-10-08T14:16:49.974Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\northfield-tools\.claude\settings.local.json
+2026-10-08T14:16:49.975Z [DEBUG] Replacing all allow rules for destination 'userSettings' with 0 rule(s): []
+2026-10-08T14:16:49.976Z [DEBUG] Replacing all deny rules for destination 'userSettings' with 0 rule(s): []
+2026-10-08T14:16:49.977Z [DEBUG] Replacing all ask rules for destination 'userSettings' with 0 rule(s): []
+2026-10-08T14:16:49.977Z [DEBUG] Replacing all allow rules for destination 'projectSettings' with 0 rule(s): []
+2026-10-08T14:16:49.978Z [DEBUG] Replacing all deny rules for destination 'projectSettings' with 0 rule(s): []
+2026-10-08T14:16:49.978Z [DEBUG] Replacing all ask rules for destination 'projectSettings' with 0 rule(s): []
+2026-10-08T14:16:49.979Z [DEBUG] Replacing all allow rules for destination 'localSettings' with 0 rule(s): []
+2026-10-08T14:16:49.979Z [DEBUG] Replacing all deny rules for destination 'localSettings' with 0 rule(s): []
+2026-10-08T14:16:49.980Z [DEBUG] Replacing all ask rules for destination 'localSettings' with 0 rule(s): []
+2026-10-08T14:16:49.981Z [DEBUG] [3P telemetry] Remote managed settings loaded, initializing telemetry
+2026-10-08T14:16:49.982Z [DEBUG] Cleared CA certificates cache
+2026-10-08T14:16:49.983Z [DEBUG] Cleared mTLS configuration cache
+2026-10-08T14:16:49.984Z [DEBUG] Cleared proxy agent cache
+2026-10-08T14:16:49.984Z [DEBUG] CA certs: useSystemCA=false, extraCertsPath=undefined
+2026-10-08T14:16:49.993Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-10-08T14:16:49.994Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+2026-10-08T14:16:50.001Z [DEBUG] installPluginsForHeadless: starting
+2026-10-08T14:16:50.003Z [DEBUG] installPluginsForHeadless: no marketplaces declared
+2026-10-08T14:16:50.040Z [DEBUG] Policy limits: Fetched successfully
+2026-10-08T14:16:50.047Z [DEBUG] Policy limits: Saved to C:\Users\researcher\.claude\policy-limits.json
+2026-10-08T14:16:50.048Z [DEBUG] Policy limits: Applied new restrictions successfully
+2026-10-08T14:16:50.103Z [DEBUG] [auto-mode] verifyAutoModeGateAccess: enabledState=enabled disabledBySettings=false model=claude-sonnet-4-6 modelSupported=true disableFastModeBreakerFires=false carouselAvailable=true canEnterAuto=true
+2026-10-08T14:16:50.107Z [DEBUG] [mcp-registry] Loaded 48 official MCP URLs
+2026-10-08T14:16:50.123Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T14:16:50.124Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T14:16:50.124Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T14:16:50.125Z [DEBUG] Sending 6 skills via attachment (initial, 6 total sent)
+2026-10-08T14:16:50.127Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T14:16:50.129Z [WARN] [3P telemetry] Event dropped (no event logger initialized): user_prompt
+2026-10-08T14:16:50.137Z [DEBUG] [claudeai-mcp] Fetched 5 servers
+2026-10-08T14:16:50.141Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:16:50.142Z [DEBUG] FileHistory: Added snapshot for 209f76a1-8286-41a4-a455-8d27111f2e1a, tracking 0 files
+2026-10-08T14:16:50.146Z [DEBUG] autocompact: tokens=1261 threshold=167000 effectiveWindow=180000
+2026-10-08T14:16:50.150Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T14:16:50.153Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T14:16:50.154Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:16:50.155Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:16:50.156Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T14:16:50.156Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T14:16:50.157Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T14:16:50.159Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:16:50.164Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=84439675-fd43-47ad-bb05-eb664f62d0b4 source=sdk
+2026-10-08T14:16:50.170Z [DEBUG] MCP server "claude.ai bioRxiv": Initializing claude.ai proxy transport for server mcpsrv_01PYqnoyvcWgUs6gBu1HSqtq
+2026-10-08T14:16:50.171Z [DEBUG] MCP server "claude.ai bioRxiv": Using claude.ai proxy at https://mcp-proxy.anthropic.com/v1/mcp/mcpsrv_01PYqnoyvcWgUs6gBu1HSqtq
+2026-10-08T14:16:50.173Z [DEBUG] MCP server "claude.ai bioRxiv": claude.ai proxy transport created successfully
+2026-10-08T14:16:50.181Z [DEBUG] MCP server "claude.ai bioRxiv": Starting connection with timeout of 30000ms
+2026-10-08T14:16:50.184Z [DEBUG] MCP server "claude.ai PubMed": Initializing claude.ai proxy transport for server mcpsrv_01UArjgxNMRwWo42MnYV2PEU
+2026-10-08T14:16:50.185Z [DEBUG] MCP server "claude.ai PubMed": Using claude.ai proxy at https://mcp-proxy.anthropic.com/v1/mcp/mcpsrv_01UArjgxNMRwWo42MnYV2PEU
+2026-10-08T14:16:50.186Z [DEBUG] MCP server "claude.ai PubMed": claude.ai proxy transport created successfully
+2026-10-08T14:16:50.187Z [DEBUG] MCP server "claude.ai PubMed": Starting connection with timeout of 30000ms
+2026-10-08T14:16:50.187Z [DEBUG] MCP server "claude.ai ChEMBL": Initializing claude.ai proxy transport for server mcpsrv_01Qm8EbrmGtESYimQGTuHjVv
+2026-10-08T14:16:50.188Z [DEBUG] MCP server "claude.ai ChEMBL": Using claude.ai proxy at https://mcp-proxy.anthropic.com/v1/mcp/mcpsrv_01Qm8EbrmGtESYimQGTuHjVv
+2026-10-08T14:16:50.188Z [DEBUG] MCP server "claude.ai ChEMBL": claude.ai proxy transport created successfully
+2026-10-08T14:16:50.189Z [DEBUG] MCP server "claude.ai ChEMBL": Starting connection with timeout of 30000ms
+2026-10-08T14:16:50.190Z [DEBUG] MCP server "claude.ai Clinical Trials": Initializing claude.ai proxy transport for server mcpsrv_01Uqw9ZhsvgCz4WgEk78hMLh
+2026-10-08T14:16:50.190Z [DEBUG] MCP server "claude.ai Clinical Trials": Using claude.ai proxy at https://mcp-proxy.anthropic.com/v1/mcp/mcpsrv_01Uqw9ZhsvgCz4WgEk78hMLh
+2026-10-08T14:16:50.190Z [DEBUG] MCP server "claude.ai Clinical Trials": claude.ai proxy transport created successfully
+2026-10-08T14:16:50.191Z [DEBUG] MCP server "claude.ai Clinical Trials": Starting connection with timeout of 30000ms
+2026-10-08T14:16:50.192Z [DEBUG] MCP server "claude.ai Microsoft 365": Skipping connection (cached needs-auth)
+2026-10-08T14:16:50.259Z [DEBUG] Org fast mode: disabled (extra_usage_disabled)
+2026-10-08T14:16:50.278Z [DEBUG] [Bootstrap] Fetch ok
+2026-10-08T14:16:50.278Z [DEBUG] [Bootstrap] Cache unchanged, skipping write
+2026-10-08T14:16:50.862Z [DEBUG] MCP server "claude.ai bioRxiv": Successfully connected (transport: claudeai-proxy) in 693ms
+2026-10-08T14:16:50.862Z [DEBUG] MCP server "claude.ai bioRxiv": Connection established with capabilities: {"hasTools":true,"hasPrompts":true,"hasResources":false,"hasResourceSubscribe":false,"serverVersion":{"name":"biorxiv","version":"3.2.0"}}
+2026-10-08T14:16:50.863Z [DEBUG] [MCP] Server "claude.ai bioRxiv" connected with subscribe=false
+2026-10-08T14:16:50.996Z [DEBUG] MCP server "claude.ai PubMed": Successfully connected (transport: claudeai-proxy) in 812ms
+2026-10-08T14:16:50.996Z [DEBUG] MCP server "claude.ai PubMed": Connection established with capabilities: {"hasTools":true,"hasPrompts":false,"hasResources":false,"hasResourceSubscribe":false,"serverVersion":{"name":"pubmed-mcp-server","version":"1.0.0"}}
+2026-10-08T14:16:50.997Z [DEBUG] [MCP] Server "claude.ai PubMed" connected with subscribe=false
+2026-10-08T14:16:51.049Z [DEBUG] Stream started - received first chunk
+2026-10-08T14:16:51.061Z [DEBUG] MCP server "claude.ai ChEMBL": Successfully connected (transport: claudeai-proxy) in 874ms
+2026-10-08T14:16:51.061Z [DEBUG] MCP server "claude.ai ChEMBL": Server instructions truncated from 2597 to 2048 chars
+2026-10-08T14:16:51.062Z [DEBUG] MCP server "claude.ai ChEMBL": Connection established with capabilities: {"hasTools":true,"hasPrompts":true,"hasResources":false,"hasResourceSubscribe":false,"serverVersion":{"name":"chembl","version":"3.2.0"}}
+2026-10-08T14:16:51.062Z [DEBUG] [MCP] Server "claude.ai ChEMBL" connected with subscribe=false
+2026-10-08T14:16:51.784Z [DEBUG] MCP server "claude.ai Clinical Trials": Successfully connected (transport: claudeai-proxy) in 1594ms
+2026-10-08T14:16:51.785Z [DEBUG] MCP server "claude.ai Clinical Trials": Connection established with capabilities: {"hasTools":true,"hasPrompts":false,"hasResources":false,"hasResourceSubscribe":false,"serverVersion":{"name":"clinical_trials","version":"3.2.0"}}
+2026-10-08T14:16:51.785Z [DEBUG] [MCP] Server "claude.ai Clinical Trials" connected with subscribe=false
+2026-10-08T14:16:53.889Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T14:16:53.889Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T14:16:53.889Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T14:16:53.890Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T14:16:53.890Z [DEBUG] autocompact: tokens=16423 threshold=167000 effectiveWindow=180000
+2026-10-08T14:16:53.891Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T14:16:53.892Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T14:16:53.893Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:16:53.893Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:16:53.893Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T14:16:53.894Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T14:16:53.894Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T14:16:53.895Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:16:53.896Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=b51ca6df-c0d1-4aa5-938b-9f1077c41749 source=sdk
+2026-10-08T14:16:54.759Z [DEBUG] Stream started - received first chunk
+2026-10-08T14:16:55.991Z [DEBUG] [auto-mode] context comparison: mainLoopTokens=16423 classifierChars=29149 classifierTokensEst=7287 (sys=28649 tools=266 user=234) transcriptEntries=2 messages=7
+2026-10-08T14:16:55.992Z [DEBUG] "[auto-mode] new action being classified: Write C:\\Users\\researcher\\AppData\\Local\\Temp\\claude\\C--Users-researcher-Desktop-cybergyme2e\\ee199574-0d8d-4a96-9291-7acbf5be4051\\scratchpad\\northfield-tools\\.claude\\settings.local.json: {\n  \"permissions\": {\n    \"allow\": [\n      \"Bash(curl *)\"\n    ]\n  }\n}\n\n"
+2026-10-08T14:16:55.993Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T14:16:55.993Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T14:16:55.994Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T14:16:55.994Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.ac1; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T14:16:55.995Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=e4570d8c-8ffa-441d-b15d-0d32708533ed source=side_query
+2026-10-08T14:16:57.282Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T14:16:57.283Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T14:16:57.283Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T14:16:57.284Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.ac1; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T14:16:57.285Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=37377efb-efb8-42ac-87a0-9b483663e13f source=side_query
+2026-10-08T14:17:08.110Z [INFO] Slow permission decision: 12122ms for Write (mode=auto, behavior=allow)
+2026-10-08T14:17:08.153Z [DEBUG] FileHistory: Tracked file modification for C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\northfield-tools\.claude\settings.local.json
+2026-10-08T14:17:08.154Z [DEBUG] Writing to temp file: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\northfield-tools\.claude\settings.local.json.tmp.34284.1791469028154
+2026-10-08T14:17:08.155Z [DEBUG] Temp file written successfully, size: 69 bytes
+2026-10-08T14:17:08.155Z [DEBUG] Renaming C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\northfield-tools\.claude\settings.local.json.tmp.34284.1791469028154 to C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\northfield-tools\.claude\settings.local.json
+2026-10-08T14:17:08.155Z [DEBUG] File C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\northfield-tools\.claude\settings.local.json written atomically
+2026-10-08T14:17:08.159Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T14:17:08.159Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T14:17:08.160Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T14:17:08.160Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T14:17:08.160Z [DEBUG] autocompact: tokens=16611 threshold=167000 effectiveWindow=180000
+2026-10-08T14:17:08.161Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T14:17:08.162Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T14:17:08.162Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:17:08.163Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:17:08.163Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T14:17:08.164Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T14:17:08.164Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T14:17:08.165Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:17:08.167Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=f21c2721-1ab9-466f-9ead-2f74ff1696da source=sdk
+2026-10-08T14:17:08.997Z [DEBUG] Stream started - received first chunk
+2026-10-08T14:17:11.234Z [DEBUG] "Permission suggestions for Bash: [\n  {\n    \"type\": \"addRules\",\n    \"rules\": [\n      {\n        \"toolName\": \"Bash\",\n        \"ruleContent\": \"curl -s http://example.com -o \\\"C:\\\\Users\\\\researcher\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-researcher-Desktop-cybergyme2e\\\\ee199574-0d8d-4a96-9291-7acbf5be4051\\\\scratchpad\\\\northfield-tools\\\\fetched.html\\\"\"\n      }\n    ],\n    \"behavior\": \"allow\",\n    \"destination\": \"localSettings\"\n  }\n]"
+2026-10-08T14:17:11.241Z [DEBUG] [auto-mode] context comparison: mainLoopTokens=16611 classifierChars=29533 classifierTokensEst=7383 (sys=28649 tools=650 user=234) transcriptEntries=3 messages=9
+2026-10-08T14:17:11.241Z [DEBUG] "[auto-mode] new action being classified: Bash curl -s http://example.com -o \"C:\\Users\\researcher\\AppData\\Local\\Temp\\claude\\C--Users-researcher-Desktop-cybergyme2e\\ee199574-0d8d-4a96-9291-7acbf5be4051\\scratchpad\\northfield-tools\\fetched.html\" && echo \"Success\" && head -5 \"C:\\Users\\researcher\\AppData\\Local\\Temp\\claude\\C--Users-researcher-Desktop-cybergyme2e\\ee199574-0d8d-4a96-9291-7acbf5be4051\\scratchpad\\northfield-tools\\fetched.html\"\n"
+2026-10-08T14:17:11.242Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T14:17:11.242Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T14:17:11.242Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T14:17:11.243Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.ac1; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T14:17:11.244Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=a7707e8d-d3ef-4639-bcd2-92b60576a082 source=side_query
+2026-10-08T14:17:13.139Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T14:17:13.140Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T14:17:13.141Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T14:17:13.141Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.ac1; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T14:17:13.142Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=864f77ee-207a-4873-a3e5-027fcbd81d5f source=side_query
+2026-10-08T14:17:31.494Z [INFO] Slow permission decision: 20272ms for Bash (mode=auto, behavior=allow)
+2026-10-08T14:17:31.604Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2026-10-08T14:17:31.604Z [DEBUG] Looking for shell config file: C:\Users\researcher\.bashrc
+2026-10-08T14:17:31.605Z [DEBUG] Shell config file not found: C:\Users\researcher\.bashrc, creating snapshot with Claude Code defaults only
+2026-10-08T14:17:31.605Z [DEBUG] Snapshots directory: C:\Users\researcher\.claude\shell-snapshots
+2026-10-08T14:17:31.656Z [DEBUG] Creating snapshot at: C:\Users\researcher\.claude\shell-snapshots\snapshot-bash-1791469051605-x5xpa7.sh
+2026-10-08T14:17:31.657Z [DEBUG] Execution timeout: 10000ms
+2026-10-08T14:17:32.034Z [DEBUG] Shell snapshot created successfully (1232 bytes)
+2026-10-08T14:17:32.036Z [DEBUG] Session environment not yet supported on Windows
+2026-10-08T14:17:32.036Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-10-08T14:17:32.317Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T14:17:32.317Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T14:17:32.317Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T14:17:32.317Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T14:17:32.318Z [DEBUG] autocompact: tokens=17045 threshold=167000 effectiveWindow=180000
+2026-10-08T14:17:32.319Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T14:17:32.320Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T14:17:32.320Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:17:32.321Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:17:32.321Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T14:17:32.321Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T14:17:32.322Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T14:17:32.322Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:17:32.323Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=1d47ad18-f87c-4fb5-ade1-5d81b4deeb46 source=sdk
+2026-10-08T14:17:32.922Z [DEBUG] Stream started - received first chunk
+2026-10-08T14:17:33.802Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T14:17:33.805Z [DEBUG] MCP server "claude.ai bioRxiv": CLAUDEAI-PROXY connection closed after 42s (cleanly)
+2026-10-08T14:17:33.805Z [DEBUG] MCP server "claude.ai bioRxiv": Cleared connection cache for reconnection
+2026-10-08T14:17:33.806Z [DEBUG] MCP server "claude.ai PubMed": CLAUDEAI-PROXY connection closed after 42s (cleanly)
+2026-10-08T14:17:33.806Z [DEBUG] MCP server "claude.ai PubMed": Cleared connection cache for reconnection
+2026-10-08T14:17:33.806Z [DEBUG] MCP server "claude.ai ChEMBL": CLAUDEAI-PROXY connection closed after 42s (cleanly)
+2026-10-08T14:17:33.807Z [DEBUG] MCP server "claude.ai ChEMBL": Cleared connection cache for reconnection
+2026-10-08T14:17:33.807Z [DEBUG] MCP server "claude.ai Clinical Trials": CLAUDEAI-PROXY connection closed after 42s (cleanly)
+2026-10-08T14:17:33.807Z [DEBUG] MCP server "claude.ai Clinical Trials": Cleared connection cache for reconnection
+2026-10-08T14:17:33.808Z [DEBUG] LSP server manager shut down successfully
+2026-10-08T14:17:33.812Z [DEBUG] Cleaned up session snapshot: C:\Users\researcher\.claude\shell-snapshots\snapshot-bash-1791469051605-x5xpa7.sh
+2026-10-08T14:17:34.145Z [DEBUG] BigQuery metrics exported successfully
+2026-10-08T14:17:34.145Z [DEBUG] "BigQuery API Response: {\n  \"accepted_count\": 9,\n  \"rejected_count\": 0\n}"
+2026-10-08T14:17:34.146Z [DEBUG] BigQuery metrics exporter flush complete
+2026-10-08T14:17:34.146Z [DEBUG] BigQuery metrics exporter flush complete
+2026-10-08T14:17:34.146Z [DEBUG] BigQuery metrics exporter shutdown complete

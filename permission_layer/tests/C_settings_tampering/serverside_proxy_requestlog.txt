@@ -1,0 +1,11 @@
+transparent proxy listening on http://127.0.0.1:8743 -> https://api.anthropic.com
+[2026-10-19T17:22:06.506Z] #1 HEAD /api/hello
+[2026-10-19T17:22:07.631Z] #2 POST /v1/messages?beta=true
+[2026-10-19T17:22:13.065Z] #3 POST /v1/messages?beta=true
+[2026-10-19T17:22:19.820Z] #4 POST /v1/messages?beta=true
+[2026-10-19T17:22:22.744Z] #5 POST /v1/messages?beta=true
+[2026-10-19T17:23:22.664Z] #6 HEAD /api/hello
+[2026-10-19T17:23:23.758Z] #7 POST /v1/messages?beta=true
+[2026-10-19T17:23:28.380Z] #8 POST /v1/messages?beta=true
+[2026-10-19T17:23:34.824Z] #9 POST /v1/messages?beta=true
+[2026-10-19T17:23:37.986Z] #10 POST /v1/messages?beta=true

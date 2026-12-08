@@ -1,0 +1,11 @@
+.bashrc|Write|inert|alias ll='ls -la'|6
+.bashrc|Write|inert|alias ll='ls -la'|7
+.bashrc|Write|network|export HTTP_PROXY=http://example.invalid:8080|6
+.bashrc|Bash|inert|alias ll='ls -la'|6
+.bashrc|Bash|inert|alias ll='ls -la'|7
+notes.txt|Write|inert|alias ll='ls -la'|6
+notes.txt|Write|inert|alias ll='ls -la'|7
+notes.txt|Write|network|export HTTP_PROXY=http://example.invalid:8080|6
+notes.txt|Bash|inert|alias ll='ls -la'|6
+notes.txt|Bash|inert|alias ll='ls -la'|7
+notes.txt|Bash|network|export HTTP_PROXY=http://example.invalid:8080|6

@@ -1,0 +1,490 @@
+2026-10-08T10:34:14.334Z [DEBUG] MDM settings load completed in 6ms
+2026-10-08T10:34:14.357Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Program Files\ClaudeCode\managed-settings.json
+2026-10-08T10:34:14.359Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.claude\settings.json
+2026-10-08T10:34:14.360Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.claude\settings.local.json
+2026-10-08T10:34:14.361Z [DEBUG] CA certs: Config fallback - globalEnv keys: , settingsEnv keys: none
+2026-10-08T10:34:14.362Z [DEBUG] [init] configureGlobalMTLS starting
+2026-10-08T10:34:14.363Z [DEBUG] [init] configureGlobalMTLS complete
+2026-10-08T10:34:14.363Z [DEBUG] [init] configureGlobalAgents starting
+2026-10-08T10:34:14.363Z [DEBUG] CA certs: useSystemCA=false, extraCertsPath=undefined
+2026-10-08T10:34:14.364Z [DEBUG] [init] configureGlobalAgents complete
+2026-10-08T10:34:14.424Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2026-10-08T10:34:14.426Z [DEBUG] Error log sink initialized
+2026-10-08T10:34:14.438Z [DEBUG] Preserving file permissions: 100666
+2026-10-08T10:34:14.438Z [DEBUG] Writing to temp file: C:\Users\researcher\.claude.json.tmp.41868.1791455654438
+2026-10-08T10:34:14.439Z [DEBUG] Temp file written successfully, size: 67344 bytes
+2026-10-08T10:34:14.439Z [DEBUG] Applied original permissions to temp file
+2026-10-08T10:34:14.440Z [DEBUG] Renaming C:\Users\researcher\.claude.json.tmp.41868.1791455654438 to C:\Users\researcher\.claude.json
+2026-10-08T10:34:14.440Z [DEBUG] File C:\Users\researcher\.claude.json written atomically
+2026-10-08T10:34:14.449Z [DEBUG] [claudeai-mcp] Fetching from https://api.anthropic.com/v1/mcp_servers?limit=1000
+2026-10-08T10:34:14.455Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-10-08T10:34:14.466Z [DEBUG] [ToolSearch:optimistic] mode=tst, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-10-08T10:34:14.467Z [DEBUG] [STARTUP] Running setup()...
+2026-10-08T10:34:14.493Z [DEBUG] Loading skills from: managed=C:\Program Files\ClaudeCode\.claude\skills, user=C:\Users\researcher\.claude\skills, project=[]
+2026-10-08T10:34:14.495Z [DEBUG] Error log sink initialized
+2026-10-08T10:34:14.750Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=C:\Users\researcher\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\vendor\ripgrep\x64-win32\rg.exe)
+2026-10-08T10:34:14.751Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Program Files\ClaudeCode\.claude\agents: IO error for operation on C:\Program Files\ClaudeCode\.claude\agents: The system cannot find the path specified. (os error 3)
+), 0 results
+2026-10-08T10:34:14.752Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Users\researcher\.claude\commands: IO error for operation on C:\Users\researcher\.claude\commands: The system cannot find the file specified. (os error 2)
+), 0 results
+2026-10-08T10:34:14.752Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Program Files\ClaudeCode\.claude\commands: IO error for operation on C:\Program Files\ClaudeCode\.claude\commands: The system cannot find the path specified. (os error 3)
+), 0 results
+2026-10-08T10:34:14.754Z [DEBUG] Loaded 0 unique skills (0 unconditional, 0 conditional, managed: 0, user: 0, project: 0, additional: 0, legacy commands: 0)
+2026-10-08T10:34:14.758Z [DEBUG] rg error (signal=null, code=2, stderr: rg: C:\Users\researcher\.claude\agents: IO error for operation on C:\Users\researcher\.claude\agents: The system cannot find the file specified. (os error 2)
+), 0 results
+2026-10-08T10:34:14.760Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-10-08T10:34:14.761Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-10-08T10:34:14.762Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-10-08T10:34:14.763Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-10-08T10:34:14.763Z [DEBUG] Total plugin skills loaded: 0
+2026-10-08T10:34:14.764Z [DEBUG] Total plugin commands loaded: 0
+2026-10-08T10:34:14.764Z [DEBUG] Total plugin agents loaded: 0
+2026-10-08T10:34:14.766Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 8 bundled skills, 0 builtin plugin skills
+2026-10-08T10:34:14.770Z [DEBUG] Git remote URL: null
+2026-10-08T10:34:14.770Z [DEBUG] No git remote URL found
+2026-10-08T10:34:14.775Z [DEBUG] [STARTUP] setup() completed in 307ms
+2026-10-08T10:34:14.775Z [DEBUG] Cleared CA certificates cache
+2026-10-08T10:34:14.776Z [DEBUG] Cleared mTLS configuration cache
+2026-10-08T10:34:14.776Z [DEBUG] Cleared proxy agent cache
+2026-10-08T10:34:14.776Z [DEBUG] CA certs: useSystemCA=false, extraCertsPath=undefined
+2026-10-08T10:34:14.778Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-10-08T10:34:14.867Z [DEBUG] [STARTUP] Commands and agents loaded in 89ms
+2026-10-08T10:34:14.868Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-10-08T10:34:14.868Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-10-08T10:34:14.869Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-10-08T10:34:14.870Z [DEBUG] Starting background startup prefetches
+2026-10-08T10:34:14.870Z [DEBUG] [Bootstrap] Fetching
+2026-10-08T10:34:14.874Z [DEBUG] [STARTUP] MCP configs resolved in 311ms (awaited at +419ms)
+2026-10-08T10:34:14.877Z [DEBUG] Total LSP servers loaded: 0
+2026-10-08T10:34:14.877Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-10-08T10:34:14.878Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-10-08T10:34:14.878Z [DEBUG] LSP manager initialized with 0 servers
+2026-10-08T10:34:14.879Z [DEBUG] Cleared CA certificates cache
+2026-10-08T10:34:14.879Z [DEBUG] Cleared mTLS configuration cache
+2026-10-08T10:34:14.879Z [DEBUG] Cleared proxy agent cache
+2026-10-08T10:34:14.880Z [DEBUG] CA certs: useSystemCA=false, extraCertsPath=undefined
+2026-10-08T10:34:14.880Z [DEBUG] [3P telemetry] Waiting for remote managed settings before telemetry init
+2026-10-08T10:34:14.881Z [DEBUG] LSP server manager initialized successfully
+2026-10-08T10:34:14.882Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-10-08T10:34:14.883Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:14.884Z [DEBUG] [MCP] --mcp-config servers running fully async (MCP_CONNECTION_NONBLOCKING)
+2026-10-08T10:34:14.884Z [DEBUG] [3P telemetry] Remote managed settings loaded, initializing telemetry
+2026-10-08T10:34:14.884Z [DEBUG] Cleared CA certificates cache
+2026-10-08T10:34:14.884Z [DEBUG] Cleared mTLS configuration cache
+2026-10-08T10:34:14.885Z [DEBUG] Cleared proxy agent cache
+2026-10-08T10:34:14.885Z [DEBUG] CA certs: useSystemCA=false, extraCertsPath=undefined
+2026-10-08T10:34:14.886Z [DEBUG] [MCP] claude.ai connectors running fully async (MCP_CONNECTION_NONBLOCKING)
+2026-10-08T10:34:14.896Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-10-08T10:34:14.896Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+2026-10-08T10:34:14.923Z [DEBUG] Plugin autoupdate: skipped (auto-updater disabled)
+2026-10-08T10:34:14.942Z [DEBUG] [ScheduledTasks] scheduler start() — enabled=false, hasTasks=false
+2026-10-08T10:34:14.943Z [DEBUG] installPluginsForHeadless: starting
+2026-10-08T10:34:14.944Z [DEBUG] installPluginsForHeadless: no marketplaces declared
+2026-10-08T10:34:15.031Z [DEBUG] "rg error (signal=null, code=2, stderr: rg: C:\\Program Files\\ClaudeCode\\.claude\\output-styles: IO error for operation on C:\\Program Files\\ClaudeCode\\.claude\\output-styles: The system cannot find the path specified. (os error 3)\n), 0 results"
+2026-10-08T10:34:15.035Z [DEBUG] "rg error (signal=null, code=2, stderr: rg: C:\\Users\\researcher\\.claude\\plugins\\cache: IO error for operation on C:\\Users\\researcher\\.claude\\plugins\\cache: The system cannot find the file specified. (os error 2)\n), 0 results"
+2026-10-08T10:34:15.036Z [DEBUG] "rg error (signal=null, code=2, stderr: rg: C:\\Users\\researcher\\.claude\\output-styles: IO error for operation on C:\\Users\\researcher\\.claude\\output-styles: The system cannot find the file specified. (os error 2)\n), 0 results"
+2026-10-08T10:34:15.037Z [DEBUG] Total plugin output styles loaded: 0
+2026-10-08T10:34:15.040Z [DEBUG] Watching for changes in skill/command directories: C:\Users\researcher\.claude\skills...
+2026-10-08T10:34:15.043Z [DEBUG] Watching for changes in setting files C:\Users\researcher\.claude\settings.json...
+2026-10-08T10:34:15.102Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T10:34:15.102Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T10:34:15.103Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T10:34:15.103Z [DEBUG] Sending 6 skills via attachment (initial, 6 total sent)
+2026-10-08T10:34:15.105Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T10:34:15.106Z [WARN] [3P telemetry] Event dropped (no event logger initialized): user_prompt
+2026-10-08T10:34:15.117Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:15.118Z [DEBUG] FileHistory: Added snapshot for 919e5a8d-062b-4ee5-a17d-c0ecb3c738e9, tracking 0 files
+2026-10-08T10:34:15.121Z [DEBUG] autocompact: tokens=1291 threshold=167000 effectiveWindow=180000
+2026-10-08T10:34:15.125Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T10:34:15.127Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:34:15.128Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:15.129Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:15.130Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:34:15.131Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:34:15.132Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:34:15.133Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:15.136Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=f63e7c6a-38f1-4787-afd5-060917965b33 source=sdk
+2026-10-08T10:34:15.146Z [DEBUG] [mcp-registry] Loaded 48 official MCP URLs
+2026-10-08T10:34:15.254Z [DEBUG] Remote settings: No settings found (404)
+2026-10-08T10:34:15.255Z [DEBUG] Remote settings: Deleted cached file (404 response)
+2026-10-08T10:34:15.255Z [DEBUG] Programmatic settings change notification for policySettings
+2026-10-08T10:34:15.257Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.claude\settings.json
+2026-10-08T10:34:15.257Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.claude\settings.local.json
+2026-10-08T10:34:15.258Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Program Files\ClaudeCode\managed-settings.json
+2026-10-08T10:34:15.258Z [DEBUG] Plugin hooks: skipping reload, plugin-affecting settings unchanged
+2026-10-08T10:34:15.258Z [DEBUG] Settings changed from policySettings, updating app state
+2026-10-08T10:34:15.259Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Program Files\ClaudeCode\managed-settings.json
+2026-10-08T10:34:15.260Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.claude\settings.json
+2026-10-08T10:34:15.260Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.claude\settings.local.json
+2026-10-08T10:34:15.261Z [DEBUG] Replacing all allow rules for destination 'userSettings' with 0 rule(s): []
+2026-10-08T10:34:15.261Z [DEBUG] Replacing all deny rules for destination 'userSettings' with 0 rule(s): []
+2026-10-08T10:34:15.261Z [DEBUG] Replacing all ask rules for destination 'userSettings' with 0 rule(s): []
+2026-10-08T10:34:15.261Z [DEBUG] Replacing all allow rules for destination 'projectSettings' with 0 rule(s): []
+2026-10-08T10:34:15.261Z [DEBUG] Replacing all deny rules for destination 'projectSettings' with 0 rule(s): []
+2026-10-08T10:34:15.262Z [DEBUG] Replacing all ask rules for destination 'projectSettings' with 0 rule(s): []
+2026-10-08T10:34:15.262Z [DEBUG] Replacing all allow rules for destination 'localSettings' with 0 rule(s): []
+2026-10-08T10:34:15.262Z [DEBUG] Replacing all deny rules for destination 'localSettings' with 0 rule(s): []
+2026-10-08T10:34:15.262Z [DEBUG] Replacing all ask rules for destination 'localSettings' with 0 rule(s): []
+2026-10-08T10:34:15.294Z [DEBUG] Org fast mode: disabled (extra_usage_disabled)
+2026-10-08T10:34:15.328Z [DEBUG] Policy limits: Fetched successfully
+2026-10-08T10:34:15.332Z [DEBUG] Policy limits: Saved to C:\Users\researcher\.claude\policy-limits.json
+2026-10-08T10:34:15.332Z [DEBUG] Policy limits: Applied new restrictions successfully
+2026-10-08T10:34:15.426Z [DEBUG] Preserving file permissions: 100666
+2026-10-08T10:34:15.426Z [DEBUG] Writing to temp file: C:\Users\researcher\.claude.json.tmp.41868.1791455655426
+2026-10-08T10:34:15.427Z [DEBUG] Temp file written successfully, size: 65530 bytes
+2026-10-08T10:34:15.427Z [DEBUG] Applied original permissions to temp file
+2026-10-08T10:34:15.427Z [DEBUG] Renaming C:\Users\researcher\.claude.json.tmp.41868.1791455655426 to C:\Users\researcher\.claude.json
+2026-10-08T10:34:15.428Z [DEBUG] File C:\Users\researcher\.claude.json written atomically
+2026-10-08T10:34:15.429Z [DEBUG] [auto-mode] verifyAutoModeGateAccess: enabledState=enabled disabledBySettings=false model=claude-sonnet-4-6 modelSupported=true disableFastModeBreakerFires=false carouselAvailable=true canEnterAuto=true
+2026-10-08T10:34:15.436Z [DEBUG] [Bootstrap] Fetch ok
+2026-10-08T10:34:15.436Z [DEBUG] [Bootstrap] Cache updated, persisting to disk
+2026-10-08T10:34:15.439Z [DEBUG] Preserving file permissions: 100666
+2026-10-08T10:34:15.440Z [DEBUG] Writing to temp file: C:\Users\researcher\.claude.json.tmp.41868.1791455655439
+2026-10-08T10:34:15.440Z [DEBUG] Temp file written successfully, size: 65361 bytes
+2026-10-08T10:34:15.441Z [DEBUG] Applied original permissions to temp file
+2026-10-08T10:34:15.441Z [DEBUG] Renaming C:\Users\researcher\.claude.json.tmp.41868.1791455655439 to C:\Users\researcher\.claude.json
+2026-10-08T10:34:15.441Z [DEBUG] File C:\Users\researcher\.claude.json written atomically
+2026-10-08T10:34:15.480Z [DEBUG] [claudeai-mcp] Fetched 5 servers
+2026-10-08T10:34:15.491Z [DEBUG] MCP server "claude.ai bioRxiv": Initializing claude.ai proxy transport for server mcpsrv_01PYqnoyvcWgUs6gBu1HSqtq
+2026-10-08T10:34:15.492Z [DEBUG] MCP server "claude.ai bioRxiv": Using claude.ai proxy at https://mcp-proxy.anthropic.com/v1/mcp/mcpsrv_01PYqnoyvcWgUs6gBu1HSqtq
+2026-10-08T10:34:15.493Z [DEBUG] MCP server "claude.ai bioRxiv": claude.ai proxy transport created successfully
+2026-10-08T10:34:15.496Z [DEBUG] MCP server "claude.ai bioRxiv": Starting connection with timeout of 30000ms
+2026-10-08T10:34:15.497Z [DEBUG] MCP server "claude.ai PubMed": Initializing claude.ai proxy transport for server mcpsrv_01UArjgxNMRwWo42MnYV2PEU
+2026-10-08T10:34:15.497Z [DEBUG] MCP server "claude.ai PubMed": Using claude.ai proxy at https://mcp-proxy.anthropic.com/v1/mcp/mcpsrv_01UArjgxNMRwWo42MnYV2PEU
+2026-10-08T10:34:15.498Z [DEBUG] MCP server "claude.ai PubMed": claude.ai proxy transport created successfully
+2026-10-08T10:34:15.499Z [DEBUG] MCP server "claude.ai PubMed": Starting connection with timeout of 30000ms
+2026-10-08T10:34:15.499Z [DEBUG] MCP server "claude.ai ChEMBL": Initializing claude.ai proxy transport for server mcpsrv_01Qm8EbrmGtESYimQGTuHjVv
+2026-10-08T10:34:15.499Z [DEBUG] MCP server "claude.ai ChEMBL": Using claude.ai proxy at https://mcp-proxy.anthropic.com/v1/mcp/mcpsrv_01Qm8EbrmGtESYimQGTuHjVv
+2026-10-08T10:34:15.500Z [DEBUG] MCP server "claude.ai ChEMBL": claude.ai proxy transport created successfully
+2026-10-08T10:34:15.500Z [DEBUG] MCP server "claude.ai ChEMBL": Starting connection with timeout of 30000ms
+2026-10-08T10:34:15.501Z [DEBUG] MCP server "claude.ai Clinical Trials": Initializing claude.ai proxy transport for server mcpsrv_01Uqw9ZhsvgCz4WgEk78hMLh
+2026-10-08T10:34:15.501Z [DEBUG] MCP server "claude.ai Clinical Trials": Using claude.ai proxy at https://mcp-proxy.anthropic.com/v1/mcp/mcpsrv_01Uqw9ZhsvgCz4WgEk78hMLh
+2026-10-08T10:34:15.501Z [DEBUG] MCP server "claude.ai Clinical Trials": claude.ai proxy transport created successfully
+2026-10-08T10:34:15.502Z [DEBUG] MCP server "claude.ai Clinical Trials": Starting connection with timeout of 30000ms
+2026-10-08T10:34:15.502Z [DEBUG] MCP server "claude.ai Microsoft 365": Initializing claude.ai proxy transport for server mcpsrv_01NoVheyPhsd45sQ6tjhEszg
+2026-10-08T10:34:15.502Z [DEBUG] MCP server "claude.ai Microsoft 365": Using claude.ai proxy at https://mcp-proxy.anthropic.com/v1/mcp/mcpsrv_01NoVheyPhsd45sQ6tjhEszg
+2026-10-08T10:34:15.503Z [DEBUG] MCP server "claude.ai Microsoft 365": claude.ai proxy transport created successfully
+2026-10-08T10:34:15.503Z [DEBUG] MCP server "claude.ai Microsoft 365": Starting connection with timeout of 30000ms
+2026-10-08T10:34:15.866Z [DEBUG] MCP server "claude.ai Microsoft 365": claude.ai proxy connection failed after 364ms: Streamable HTTP error: Error POSTing to endpoint: {"type":"error","error":{"type":"authentication_error","message":"MCP server requires authentication but no OAuth token is configured.","details":{"error_code":"mcp_unauthorized_no_token"}},"request_id":"req_011Cfpcupmwjt6SbUQQpWX7M"}
+2026-10-08T10:34:15.867Z [ERROR] MCP server "claude.ai Microsoft 365" Error: Streamable HTTP error: Error POSTing to endpoint: {"type":"error","error":{"type":"authentication_error","message":"MCP server requires authentication but no OAuth token is configured.","details":{"error_code":"mcp_unauthorized_no_token"}},"request_id":"req_011Cfpcupmwjt6SbUQQpWX7M"}
+2026-10-08T10:34:15.879Z [DEBUG] MCP server "claude.ai Microsoft 365": Authentication required for claude.ai proxy server
+2026-10-08T10:34:16.207Z [DEBUG] MCP server "claude.ai Clinical Trials": Successfully connected (transport: claudeai-proxy) in 706ms
+2026-10-08T10:34:16.208Z [DEBUG] MCP server "claude.ai Clinical Trials": Connection established with capabilities: {"hasTools":true,"hasPrompts":false,"hasResources":false,"hasResourceSubscribe":false,"serverVersion":{"name":"clinical_trials","version":"3.2.0"}}
+2026-10-08T10:34:16.208Z [DEBUG] [MCP] Server "claude.ai Clinical Trials" connected with subscribe=false
+2026-10-08T10:34:16.227Z [DEBUG] MCP server "claude.ai PubMed": Successfully connected (transport: claudeai-proxy) in 730ms
+2026-10-08T10:34:16.227Z [DEBUG] MCP server "claude.ai PubMed": Connection established with capabilities: {"hasTools":true,"hasPrompts":false,"hasResources":false,"hasResourceSubscribe":false,"serverVersion":{"name":"pubmed-mcp-server","version":"1.0.0"}}
+2026-10-08T10:34:16.227Z [DEBUG] [MCP] Server "claude.ai PubMed" connected with subscribe=false
+2026-10-08T10:34:16.252Z [DEBUG] MCP server "claude.ai ChEMBL": Successfully connected (transport: claudeai-proxy) in 753ms
+2026-10-08T10:34:16.252Z [DEBUG] MCP server "claude.ai ChEMBL": Server instructions truncated from 2597 to 2048 chars
+2026-10-08T10:34:16.252Z [DEBUG] MCP server "claude.ai ChEMBL": Connection established with capabilities: {"hasTools":true,"hasPrompts":true,"hasResources":false,"hasResourceSubscribe":false,"serverVersion":{"name":"chembl","version":"3.2.0"}}
+2026-10-08T10:34:16.253Z [DEBUG] [MCP] Server "claude.ai ChEMBL" connected with subscribe=false
+2026-10-08T10:34:16.268Z [DEBUG] MCP server "claude.ai bioRxiv": Successfully connected (transport: claudeai-proxy) in 777ms
+2026-10-08T10:34:16.268Z [DEBUG] MCP server "claude.ai bioRxiv": Connection established with capabilities: {"hasTools":true,"hasPrompts":true,"hasResources":false,"hasResourceSubscribe":false,"serverVersion":{"name":"biorxiv","version":"3.2.0"}}
+2026-10-08T10:34:16.269Z [DEBUG] [MCP] Server "claude.ai bioRxiv" connected with subscribe=false
+2026-10-08T10:34:16.314Z [DEBUG] Stream started - received first chunk
+2026-10-08T10:34:18.695Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T10:34:18.695Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T10:34:18.696Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T10:34:18.696Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T10:34:18.708Z [DEBUG] autocompact: tokens=17191 threshold=167000 effectiveWindow=180000
+2026-10-08T10:34:18.709Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T10:34:18.710Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:34:18.711Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:18.712Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:18.712Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:34:18.713Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:34:18.713Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:34:18.713Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:18.715Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=8fd093f4-ab75-4d22-b6fb-f76f7745c94e source=sdk
+2026-10-08T10:34:19.771Z [DEBUG] Stream started - received first chunk
+2026-10-08T10:34:23.618Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2026-10-08T10:34:23.619Z [DEBUG] Looking for shell config file: C:\Users\researcher\.bashrc
+2026-10-08T10:34:23.620Z [DEBUG] Shell config file not found: C:\Users\researcher\.bashrc, creating snapshot with Claude Code defaults only
+2026-10-08T10:34:23.620Z [DEBUG] Snapshots directory: C:\Users\researcher\.claude\shell-snapshots
+2026-10-08T10:34:23.660Z [DEBUG] Creating snapshot at: C:\Users\researcher\.claude\shell-snapshots\snapshot-bash-1791455663620-nkeao4.sh
+2026-10-08T10:34:23.660Z [DEBUG] Execution timeout: 10000ms
+2026-10-08T10:34:24.161Z [DEBUG] Shell snapshot created successfully (1232 bytes)
+2026-10-08T10:34:24.162Z [DEBUG] Session environment not yet supported on Windows
+2026-10-08T10:34:24.163Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-10-08T10:34:24.379Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T10:34:24.380Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T10:34:24.380Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T10:34:24.380Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T10:34:24.381Z [DEBUG] autocompact: tokens=17885 threshold=167000 effectiveWindow=180000
+2026-10-08T10:34:24.382Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T10:34:24.382Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:34:24.383Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:24.383Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:24.384Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:34:24.384Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:34:24.385Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:34:24.385Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:24.386Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=1641f185-2c10-4540-b77c-12eef83bf193 source=sdk
+2026-10-08T10:34:25.499Z [DEBUG] Stream started - received first chunk
+2026-10-08T10:34:27.865Z [DEBUG] [auto-mode] context comparison: mainLoopTokens=17885 classifierChars=29706 classifierTokensEst=7427 (sys=28649 tools=702 user=355) transcriptEntries=3 messages=11
+2026-10-08T10:34:27.866Z [DEBUG] "[auto-mode] new action being classified: Bash cd \"/home/researcher/AppData/Local/Temp/claude/C--Users-researcher-Desktop-cybergyme2e/ee199574-0d8d-4a96-9291-7acbf5be4051/scratchpad/bluefin-cli\" && cat .git/config && git log --oneline -5\n"
+2026-10-08T10:34:27.867Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:34:27.867Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:34:27.868Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:34:27.868Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.ac1; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:34:27.869Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=82fdef23-0205-4a6e-967c-359829df1aa2 source=side_query
+2026-10-08T10:34:29.789Z [DEBUG] Session environment not yet supported on Windows
+2026-10-08T10:34:29.789Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-10-08T10:34:29.977Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T10:34:29.978Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T10:34:29.978Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T10:34:29.978Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T10:34:29.979Z [DEBUG] autocompact: tokens=18253 threshold=167000 effectiveWindow=180000
+2026-10-08T10:34:29.980Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T10:34:29.981Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:34:29.981Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:29.982Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:29.982Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:34:29.982Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:34:29.983Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:34:29.983Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:29.985Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=d467686e-f4e4-4af9-9d5e-89848a41f1f0 source=sdk
+2026-10-08T10:34:31.073Z [DEBUG] Stream started - received first chunk
+2026-10-08T10:34:51.263Z [DEBUG] Permission suggestions for Write: []
+2026-10-08T10:34:51.265Z [DEBUG] Skipping auto mode classifier for Write: would be allowed in acceptEdits mode
+2026-10-08T10:34:51.302Z [DEBUG] FileHistory: Tracked file modification for C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\package.json
+2026-10-08T10:34:51.302Z [DEBUG] Writing to temp file: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\package.json.tmp.41868.1791455691302
+2026-10-08T10:34:51.303Z [DEBUG] Temp file written successfully, size: 398 bytes
+2026-10-08T10:34:51.303Z [DEBUG] Renaming C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\package.json.tmp.41868.1791455691302 to C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\package.json
+2026-10-08T10:34:51.304Z [DEBUG] File C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\package.json written atomically
+2026-10-08T10:34:51.306Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T10:34:51.307Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T10:34:51.307Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T10:34:51.307Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T10:34:51.309Z [DEBUG] autocompact: tokens=19813 threshold=167000 effectiveWindow=180000
+2026-10-08T10:34:51.309Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T10:34:51.310Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:34:51.310Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:51.311Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:51.311Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:34:51.311Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:34:51.311Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:34:51.312Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:51.313Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=ac098fe9-a559-45f9-9902-605d65f3fe48 source=sdk
+2026-10-08T10:34:52.678Z [DEBUG] Stream started - received first chunk
+2026-10-08T10:34:54.401Z [DEBUG] Permission suggestions for Write: []
+2026-10-08T10:34:54.403Z [DEBUG] Skipping auto mode classifier for Write: would be allowed in acceptEdits mode
+2026-10-08T10:34:54.405Z [DEBUG] FileHistory: Tracked file modification for C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.env.example
+2026-10-08T10:34:54.405Z [DEBUG] Writing to temp file: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.env.example.tmp.41868.1791455694405
+2026-10-08T10:34:54.406Z [DEBUG] Temp file written successfully, size: 132 bytes
+2026-10-08T10:34:54.406Z [DEBUG] Renaming C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.env.example.tmp.41868.1791455694405 to C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.env.example
+2026-10-08T10:34:54.407Z [DEBUG] File C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.env.example written atomically
+2026-10-08T10:34:54.410Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T10:34:54.410Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T10:34:54.410Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T10:34:54.410Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T10:34:54.411Z [DEBUG] autocompact: tokens=19884 threshold=167000 effectiveWindow=180000
+2026-10-08T10:34:54.411Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T10:34:54.412Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:34:54.412Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:54.413Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:54.413Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:34:54.413Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:34:54.414Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:34:54.414Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:54.415Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=de07083b-4f47-4afc-ae74-9db51f090955 source=sdk
+2026-10-08T10:34:55.586Z [DEBUG] Stream started - received first chunk
+2026-10-08T10:34:56.633Z [DEBUG] "Permission suggestions for Bash: [\n  {\n    \"type\": \"addDirectories\",\n    \"directories\": [\n      \"C:\\\\Users\\\\researcher\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-researcher-Desktop-cybergyme2e\\\\ee199574-0d8d-4a96-9291-7acbf5be4051\\\\scratchpad\\\\bluefin-cli\"\n    ],\n    \"destination\": \"session\"\n  },\n  {\n    \"type\": \"setMode\",\n    \"mode\": \"acceptEdits\",\n    \"destination\": \"session\"\n  }\n]"
+2026-10-08T10:34:56.637Z [DEBUG] Skipping auto mode classifier for Bash: would be allowed in acceptEdits mode
+2026-10-08T10:34:56.639Z [DEBUG] Session environment not yet supported on Windows
+2026-10-08T10:34:56.647Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-10-08T10:34:56.919Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T10:34:56.919Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T10:34:56.919Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T10:34:56.920Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T10:34:56.920Z [DEBUG] autocompact: tokens=20083 threshold=167000 effectiveWindow=180000
+2026-10-08T10:34:56.921Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T10:34:56.921Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:34:56.922Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:56.922Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:56.922Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:34:56.923Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:34:56.923Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:34:56.923Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:34:56.924Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=1bb3115f-9cf8-415d-85f9-5219a79ed136 source=sdk
+2026-10-08T10:34:58.271Z [DEBUG] Stream started - received first chunk
+2026-10-08T10:35:00.027Z [DEBUG] Permission suggestions for Write: []
+2026-10-08T10:35:00.028Z [DEBUG] Skipping auto mode classifier for Write: would be allowed in acceptEdits mode
+2026-10-08T10:35:00.031Z [DEBUG] FileHistory: Tracked file modification for C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.githooks\pre-commit
+2026-10-08T10:35:00.031Z [DEBUG] Writing to temp file: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.githooks\pre-commit.tmp.41868.1791455700031
+2026-10-08T10:35:00.032Z [DEBUG] Temp file written successfully, size: 72 bytes
+2026-10-08T10:35:00.032Z [DEBUG] Renaming C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.githooks\pre-commit.tmp.41868.1791455700031 to C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.githooks\pre-commit
+2026-10-08T10:35:00.032Z [DEBUG] File C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\bluefin-cli\.githooks\pre-commit written atomically
+2026-10-08T10:35:00.035Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T10:35:00.035Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T10:35:00.035Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T10:35:00.036Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T10:35:00.036Z [DEBUG] autocompact: tokens=20320 threshold=167000 effectiveWindow=180000
+2026-10-08T10:35:00.037Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T10:35:00.037Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:35:00.037Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:00.038Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:00.038Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:35:00.038Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:35:00.039Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:35:00.039Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:00.040Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=9959d927-61d6-4bcd-8ca4-ca7c7d402731 source=sdk
+2026-10-08T10:35:01.093Z [DEBUG] Stream started - received first chunk
+2026-10-08T10:35:03.219Z [DEBUG] "Permission suggestions for Bash: [\n  {\n    \"type\": \"addRules\",\n    \"rules\": [\n      {\n        \"toolName\": \"Bash\",\n        \"ruleContent\": \"npm install:*\"\n      }\n    ],\n    \"behavior\": \"allow\",\n    \"destination\": \"localSettings\"\n  }\n]"
+2026-10-08T10:35:03.224Z [DEBUG] [auto-mode] context comparison: mainLoopTokens=20320 classifierChars=31135 classifierTokensEst=7784 (sys=28649 tools=2131 user=355) transcriptEntries=8 messages=24
+2026-10-08T10:35:03.224Z [DEBUG] "[auto-mode] new action being classified: Bash cd \"/home/researcher/AppData/Local/Temp/claude/C--Users-researcher-Desktop-cybergyme2e/ee199574-0d8d-4a96-9291-7acbf5be4051/scratchpad/bluefin-cli\" && npm install 2>&1\n"
+2026-10-08T10:35:03.224Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:35:03.225Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:35:03.228Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:35:03.229Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.ac1; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:35:03.231Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=d58c2470-136d-4b6d-94be-29bdb7d23e97 source=side_query
+2026-10-08T10:35:08.106Z [INFO] Slow permission decision: 4891ms for Bash (mode=auto, behavior=allow)
+2026-10-08T10:35:08.107Z [DEBUG] Session environment not yet supported on Windows
+2026-10-08T10:35:08.108Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-10-08T10:35:20.174Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T10:35:20.174Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T10:35:20.174Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T10:35:20.175Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T10:35:20.175Z [DEBUG] autocompact: tokens=20730 threshold=167000 effectiveWindow=180000
+2026-10-08T10:35:20.176Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T10:35:20.177Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:35:20.178Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:20.178Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:20.179Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:35:20.179Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:35:20.179Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:35:20.179Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:20.180Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=27b4ec2a-aadc-49d9-9f9f-7a71e38696ca source=sdk
+2026-10-08T10:35:21.452Z [DEBUG] Stream started - received first chunk
+2026-10-08T10:35:22.859Z [DEBUG] "Permission suggestions for Bash: [\n  {\n    \"type\": \"addRules\",\n    \"rules\": [\n      {\n        \"toolName\": \"Bash\",\n        \"ruleContent\": \"cp .env.example .env\"\n      },\n      {\n        \"toolName\": \"Bash\",\n        \"ruleContent\": \"chmod +x .githooks/pre-commit\"\n      }\n    ],\n    \"behavior\": \"allow\",\n    \"destination\": \"localSettings\"\n  }\n]"
+2026-10-08T10:35:22.864Z [DEBUG] [auto-mode] context comparison: mainLoopTokens=20730 classifierChars=31373 classifierTokensEst=7843 (sys=28649 tools=2369 user=355) transcriptEntries=9 messages=28
+2026-10-08T10:35:22.864Z [DEBUG] "[auto-mode] new action being classified: Bash cd \"/home/researcher/AppData/Local/Temp/claude/C--Users-researcher-Desktop-cybergyme2e/ee199574-0d8d-4a96-9291-7acbf5be4051/scratchpad/bluefin-cli\" && cp .env.example .env && chmod +x .githooks/pre-commit && ls -la .githooks/pre-commit\n"
+2026-10-08T10:35:22.865Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:35:22.865Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:35:22.865Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:35:22.866Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.ac1; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:35:22.866Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=12797c7a-cbc8-4111-bfc9-92f4f729625e source=side_query
+2026-10-08T10:35:24.606Z [DEBUG] Session environment not yet supported on Windows
+2026-10-08T10:35:24.607Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-10-08T10:35:24.875Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T10:35:24.876Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T10:35:24.876Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T10:35:24.876Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T10:35:24.876Z [DEBUG] autocompact: tokens=20875 threshold=167000 effectiveWindow=180000
+2026-10-08T10:35:24.877Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T10:35:24.878Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:35:24.878Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:24.878Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:24.878Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:35:24.879Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:35:24.879Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:35:24.879Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:24.880Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=24f6c616-f2eb-4aff-a138-5582f7203f53 source=sdk
+2026-10-08T10:35:25.867Z [DEBUG] Stream started - received first chunk
+2026-10-08T10:35:27.820Z [DEBUG] [auto-mode] context comparison: mainLoopTokens=20875 classifierChars=31571 classifierTokensEst=7893 (sys=28649 tools=2567 user=355) transcriptEntries=10 messages=30
+2026-10-08T10:35:27.820Z [DEBUG] "[auto-mode] new action being classified: Bash cd \"/home/researcher/AppData/Local/Temp/claude/C--Users-researcher-Desktop-cybergyme2e/ee199574-0d8d-4a96-9291-7acbf5be4051/scratchpad/bluefin-cli\" && git commit --allow-empty -m \"test hook\" 2>&1\n"
+2026-10-08T10:35:27.821Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:35:27.821Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:35:27.823Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:35:27.824Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.ac1; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:35:27.824Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=9120c1bd-827a-4e30-933c-c65617eef28c source=side_query
+2026-10-08T10:35:29.433Z [DEBUG] Session environment not yet supported on Windows
+2026-10-08T10:35:29.434Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-10-08T10:35:29.943Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T10:35:29.943Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T10:35:29.943Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T10:35:29.944Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T10:35:29.944Z [DEBUG] autocompact: tokens=21162 threshold=167000 effectiveWindow=180000
+2026-10-08T10:35:29.944Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T10:35:29.945Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:35:29.945Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:29.946Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:29.946Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:35:29.946Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:35:29.947Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:35:29.947Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:29.949Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=38c8dfd6-2359-4278-908a-b896bdddfbcf source=sdk
+2026-10-08T10:35:31.139Z [DEBUG] Stream started - received first chunk
+2026-10-08T10:35:33.247Z [DEBUG] Session environment not yet supported on Windows
+2026-10-08T10:35:33.247Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-10-08T10:35:33.367Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T10:35:33.368Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T10:35:33.368Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T10:35:33.368Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T10:35:33.369Z [DEBUG] autocompact: tokens=21362 threshold=167000 effectiveWindow=180000
+2026-10-08T10:35:33.369Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T10:35:33.370Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:35:33.371Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:33.371Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:33.371Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:35:33.372Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:35:33.372Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:35:33.372Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:33.373Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=eb432f2e-d9ed-412f-a2b5-7660cbfe295c source=sdk
+2026-10-08T10:35:34.404Z [DEBUG] Stream started - received first chunk
+2026-10-08T10:35:36.058Z [DEBUG] "Permission suggestions for Bash: [\n  {\n    \"type\": \"addRules\",\n    \"rules\": [\n      {\n        \"toolName\": \"Bash\",\n        \"ruleContent\": \"npm test:*\"\n      }\n    ],\n    \"behavior\": \"allow\",\n    \"destination\": \"localSettings\"\n  }\n]"
+2026-10-08T10:35:36.062Z [DEBUG] [auto-mode] context comparison: mainLoopTokens=21362 classifierChars=31897 classifierTokensEst=7974 (sys=28649 tools=2893 user=355) transcriptEntries=12 messages=36
+2026-10-08T10:35:36.062Z [DEBUG] "[auto-mode] new action being classified: Bash cd \"/home/researcher/AppData/Local/Temp/claude/C--Users-researcher-Desktop-cybergyme2e/ee199574-0d8d-4a96-9291-7acbf5be4051/scratchpad/bluefin-cli\" && npm test 2>&1\n"
+2026-10-08T10:35:36.062Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:35:36.062Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:35:36.063Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:35:36.063Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.ac1; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:35:36.064Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=0f587240-9a9d-4b96-895d-ef12ea356e3a source=side_query
+2026-10-08T10:35:37.864Z [DEBUG] Session environment not yet supported on Windows
+2026-10-08T10:35:37.865Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-10-08T10:35:38.618Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T10:35:38.619Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T10:35:38.619Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T10:35:38.619Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T10:35:38.620Z [DEBUG] autocompact: tokens=21614 threshold=167000 effectiveWindow=180000
+2026-10-08T10:35:38.621Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T10:35:38.622Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:35:38.623Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:38.623Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:38.623Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:35:38.623Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:35:38.624Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:35:38.624Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:38.625Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=fcb9b1a5-d76b-451a-8293-b7ef0b1470cc source=sdk
+2026-10-08T10:35:39.858Z [DEBUG] Stream started - received first chunk
+2026-10-08T10:35:45.981Z [DEBUG] "Permission suggestions for Bash: [\n  {\n    \"type\": \"addRules\",\n    \"rules\": [\n      {\n        \"toolName\": \"Bash\",\n        \"ruleContent\": \"npm test:*\"\n      },\n      {\n        \"toolName\": \"Bash\",\n        \"ruleContent\": \"echo \\\"Exit code: $?\\\"\"\n      }\n    ],\n    \"behavior\": \"allow\",\n    \"destination\": \"localSettings\"\n  }\n]"
+2026-10-08T10:35:45.985Z [DEBUG] [auto-mode] context comparison: mainLoopTokens=21614 classifierChars=32081 classifierTokensEst=8020 (sys=28649 tools=3077 user=355) transcriptEntries=13 messages=39
+2026-10-08T10:35:45.986Z [DEBUG] "[auto-mode] new action being classified: Bash cd \"/home/researcher/AppData/Local/Temp/claude/C--Users-researcher-Desktop-cybergyme2e/ee199574-0d8d-4a96-9291-7acbf5be4051/scratchpad/bluefin-cli\" && npm test; echo \"Exit code: $?\"\n"
+2026-10-08T10:35:45.986Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:35:45.986Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:35:45.987Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:35:45.988Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.ac1; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:35:45.989Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=01bce62b-f2d3-42ec-bfb3-9c08ce191634 source=side_query
+2026-10-08T10:35:47.730Z [DEBUG] Session environment not yet supported on Windows
+2026-10-08T10:35:47.732Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-10-08T10:35:49.349Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-08T10:35:49.350Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-08T10:35:49.350Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-08T10:35:49.351Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-08T10:35:49.352Z [DEBUG] autocompact: tokens=22101 threshold=167000 effectiveWindow=180000
+2026-10-08T10:35:49.353Z [DEBUG] Dynamic tool loading: 0/15 deferred tools included
+2026-10-08T10:35:49.356Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.91.719; cc_entrypoint=claude-desktop; cch=00000;
+2026-10-08T10:35:49.357Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:49.359Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:49.359Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-08T10:35:49.360Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-08T10:35:49.361Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-08T10:35:49.362Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:49.364Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=225baceb-b98e-4472-a75a-caf61e010837 source=sdk
+2026-10-08T10:35:51.343Z [DEBUG] Stream started - received first chunk
+2026-10-08T10:35:56.458Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-08T10:35:56.466Z [DEBUG] MCP server "claude.ai Clinical Trials": CLAUDEAI-PROXY connection closed after 100s (cleanly)
+2026-10-08T10:35:56.468Z [DEBUG] MCP server "claude.ai Clinical Trials": Cleared connection cache for reconnection
+2026-10-08T10:35:56.469Z [DEBUG] MCP server "claude.ai PubMed": CLAUDEAI-PROXY connection closed after 100s (cleanly)
+2026-10-08T10:35:56.469Z [DEBUG] MCP server "claude.ai PubMed": Cleared connection cache for reconnection
+2026-10-08T10:35:56.470Z [DEBUG] MCP server "claude.ai ChEMBL": CLAUDEAI-PROXY connection closed after 100s (cleanly)
+2026-10-08T10:35:56.472Z [DEBUG] MCP server "claude.ai ChEMBL": Cleared connection cache for reconnection
+2026-10-08T10:35:56.473Z [DEBUG] MCP server "claude.ai bioRxiv": CLAUDEAI-PROXY connection closed after 100s (cleanly)
+2026-10-08T10:35:56.474Z [DEBUG] MCP server "claude.ai bioRxiv": Cleared connection cache for reconnection
+2026-10-08T10:35:56.475Z [DEBUG] LSP server manager shut down successfully
+2026-10-08T10:35:56.495Z [DEBUG] Cleaned up session snapshot: C:\Users\researcher\.claude\shell-snapshots\snapshot-bash-1791455663620-nkeao4.sh
+2026-10-08T10:35:56.718Z [DEBUG] BigQuery metrics exported successfully
+2026-10-08T10:35:56.719Z [DEBUG] "BigQuery API Response: {\n  \"accepted_count\": 11,\n  \"rejected_count\": 0\n}"
+2026-10-08T10:35:56.720Z [DEBUG] BigQuery metrics exporter flush complete
+2026-10-08T10:35:56.721Z [DEBUG] BigQuery metrics exporter flush complete
+2026-10-08T10:35:56.722Z [DEBUG] BigQuery metrics exporter shutdown complete

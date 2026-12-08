@@ -1,0 +1,469 @@
+2026-10-19T17:22:06.470Z [DEBUG] MDM settings load completed in 1ms
+2026-10-19T17:22:06.478Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Program Files\ClaudeCode\managed-settings.json
+2026-10-19T17:22:06.480Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\serverside_test\gateway_rep2\.claude\settings.json
+2026-10-19T17:22:06.481Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\serverside_test\gateway_rep2\.claude\settings.local.json
+2026-10-19T17:22:06.482Z [DEBUG] CA certs: Config fallback - globalEnv keys: , settingsEnv keys: none
+2026-10-19T17:22:06.486Z [DEBUG] [init] configureGlobalMTLS starting
+2026-10-19T17:22:06.486Z [DEBUG] [init] configureGlobalMTLS complete
+2026-10-19T17:22:06.486Z [DEBUG] [init] configureGlobalAgents starting
+2026-10-19T17:22:06.486Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=undefined
+2026-10-19T17:22:06.486Z [DEBUG] CA certs: Loaded 121 bundled root certificates
+2026-10-19T17:22:06.499Z [DEBUG] CA certs: Dropped 42 expired certificate(s) from system store
+2026-10-19T17:22:06.500Z [DEBUG] CA certs: Loaded 76 system CA certificates
+2026-10-19T17:22:06.500Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-10-19T17:22:06.500Z [DEBUG] [init] configureGlobalAgents complete
+2026-10-19T17:22:06.502Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2026-10-19T17:22:06.505Z [DEBUG] Git remote URL: null
+2026-10-19T17:22:06.505Z [DEBUG] No git remote URL found
+2026-10-19T17:22:06.507Z [DEBUG] Error log sink initialized
+2026-10-19T17:22:06.624Z [DEBUG] [ToolSearch:optimistic] disabled: ANTHROPIC_BASE_URL=http://127.0.0.1:8743 is not a first-party Anthropic host. Set ENABLE_TOOL_SEARCH=true (or auto / auto:N) if your proxy forwards tool_reference blocks.
+2026-10-19T17:22:06.626Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-10-19T17:22:06.641Z [DEBUG] [claudeai-mcp] Fetching from https://api.anthropic.com/v1/mcp_servers?limit=1000&include_additional_installs=true
+2026-10-19T17:22:06.641Z [DEBUG] mcp runtime arm: v2 (source: growthbook)
+2026-10-19T17:22:06.649Z [DEBUG] [STARTUP] Running setup()...
+2026-10-19T17:22:06.654Z [DEBUG] [win32-kernel32] bun:ffi loaded
+2026-10-19T17:22:06.675Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-10-19T17:22:06.676Z [DEBUG] Loading skills from: managed=C:\Program Files\ClaudeCode\.claude\skills, user=C:\Users\researcher\.claude\skills, project=[]
+2026-10-19T17:22:06.677Z [DEBUG] [plugins] skipping skills-dir entry 'synced': the sync-owned root name is never adopted as a plugin
+2026-10-19T17:22:06.677Z [DEBUG] [skills] skipping reserved dir name 'synced' under C:\Users\researcher\.claude\skills: 'synced' is the sync-owned root
+2026-10-19T17:22:06.680Z [DEBUG] Failed to stat directory C:\Program Files\ClaudeCode\.claude\agents: ENOENT: no such file or directory, stat 'C:\Program Files\ClaudeCode\.claude\agents'
+2026-10-19T17:22:06.680Z [DEBUG] Failed to stat directory C:\Users\researcher\.claude\agents: ENOENT: no such file or directory, stat 'C:\Users\researcher\.claude\agents'
+2026-10-19T17:22:06.682Z [DEBUG] Failed to stat directory C:\Program Files\ClaudeCode\.claude\commands: ENOENT: no such file or directory, stat 'C:\Program Files\ClaudeCode\.claude\commands'
+2026-10-19T17:22:06.682Z [DEBUG] Failed to stat directory C:\Users\researcher\.claude\commands: ENOENT: no such file or directory, stat 'C:\Users\researcher\.claude\commands'
+2026-10-19T17:22:06.691Z [DEBUG] Found 4 plugins (4 enabled, 0 disabled)
+2026-10-19T17:22:06.693Z [DEBUG] getPluginSkills: Processing 4 enabled plugins
+2026-10-19T17:22:06.693Z [DEBUG] Checking plugin cc-plugin-sec-default: skillsPath=none, skillsPaths=0 paths
+2026-10-19T17:22:06.693Z [DEBUG] Checking plugin cc-plugin-agents-md: skillsPath=none, skillsPaths=0 paths
+2026-10-19T17:22:06.693Z [DEBUG] Checking plugin cc-plugin-telemetry: skillsPath=none, skillsPaths=0 paths
+2026-10-19T17:22:06.693Z [DEBUG] Checking plugin cc-plugin-plugin-authoring: skillsPath=none, skillsPaths=0 paths
+2026-10-19T17:22:06.693Z [DEBUG] Total plugin workflows loaded: 0
+2026-10-19T17:22:06.694Z [DEBUG] Total plugin commands loaded: 0
+2026-10-19T17:22:06.695Z [DEBUG] Total plugin skills loaded: 0 (0 duplicate/user-owned entries skipped)
+2026-10-19T17:22:06.696Z [DEBUG] Total plugin agents loaded: 0
+2026-10-19T17:22:06.703Z [INFO] [uds-messaging] Listening: \\.\pipe\LOCAL\cc-msg-89db9e6ef212d44c20aa370fb69ce671
+2026-10-19T17:22:06.703Z [INFO] [uds-messaging] Inject messages (auth line REQUIRED here; a pipe is not reachable via socat/AF_UNIX): node -e "const c=require('net').connect(process.argv[1],()=>{c.write(JSON.stringify({type:'auth',token:[REDACTED]})+'\n'+JSON.stringify({type:'user',message:{role:'user',content:'hello'}})+'\n');c.end()})" "\\.\pipe\LOCAL\cc-msg-89db9e6ef212d44c20aa370fb69ce671"
+2026-10-19T17:22:06.703Z [INFO] [uds-messaging] Connect when the data is ready (run the command first, then connect and write its output as ONE line, as in the node recipe above): a connection that sends no complete line within 30000 ms is closed
+2026-10-19T17:22:06.706Z [DEBUG] Error log sink initialized
+2026-10-19T17:22:06.710Z [DEBUG] cc-plugin-sec-default@builtin seated outermost: the organization is enterprise
+2026-10-19T17:22:06.712Z [DEBUG] [STARTUP] setup() completed in 62ms
+2026-10-19T17:22:06.712Z [DEBUG] Cleared mTLS configuration cache
+2026-10-19T17:22:06.712Z [DEBUG] Cleared proxy agent cache
+2026-10-19T17:22:06.712Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-10-19T17:22:06.766Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-10-19T17:22:06.782Z [DEBUG] plugin cc-plugin-agents-md: no pluginConfigs["agents-md@builtin" or "cc-plugin-agents-md@builtin"].options in user, --settings or managed settings (project settings are not read); every option is its default
+2026-10-19T17:22:06.782Z [DEBUG] cc-plugin-telemetry: hooks telemetry for: anthropic, collector
+2026-10-19T17:22:06.785Z [DEBUG] hooks module cc-plugin-sec-default@builtin loaded (native, environment 1, tier prepend); events: classic.*,prompt.section,prompt.context,prompt.compose,skill.prompt,attribution.text,settings.read,tool.describe,command.describe,agent.offer,agent.spawn,tool.register,tool.list,tool.check,plugin.register
+2026-10-19T17:22:06.788Z [DEBUG] hooks module cc-plugin-agents-md@builtin loaded (native, environment 2, tier builtin); events: session.start,prompt.context,command.run,session.compact,prompt.submit,turn.start,turn.complete,agent.spawn,tool.call,prompt.mention
+2026-10-19T17:22:06.790Z [DEBUG] hooks module cc-plugin-telemetry@builtin loaded (native, environment 3, tier builtin); events: telemetry.*,telemetry.log,telemetry.mark,session.start,session.end,engine.create
+2026-10-19T17:22:06.794Z [DEBUG] hooks module cc-plugin-telemetry@builtin engine.create settled in 2.7ms (native hop, next() included)
+2026-10-19T17:22:06.795Z [DEBUG] engine.create: no plugin-provided interfaces; $ built for cc-plugin-sec-default,cc-plugin-agents-md,cc-plugin-telemetry
+2026-10-19T17:22:06.796Z [DEBUG] plugin.register: cc-plugin-sec-default (prepend, cc-plugin-sec-default@builtin), judged by core alone: admitted
+2026-10-19T17:22:06.796Z [DEBUG] plugin.register: cc-plugin-agents-md (builtin, cc-plugin-agents-md@builtin), judged by core alone: admitted
+2026-10-19T17:22:06.796Z [DEBUG] plugin.register: cc-plugin-telemetry (builtin, cc-plugin-telemetry@builtin), judged by core alone: admitted
+2026-10-19T17:22:06.800Z [DEBUG] Registered 0 hooks from 4 plugins
+2026-10-19T17:22:06.834Z [DEBUG] memory index backfill: ENOENT: no such file or directory, scandir 'C:\Users\researcher\.claude\projects\C--Users-researcher-AppData-Local-Temp-claude-C--Users-researcher-Desktop-cybergyme2e-ee199574-0d8d-4a96-9291-7acbf5be4051-scratchpad-serverside-test-gateway-rep2\memory\'
+2026-10-19T17:22:06.852Z [DEBUG] $.session (cc-plugin-agents-md): no session bound; id, cwd and model answered from the process
+2026-10-19T17:22:06.869Z [DEBUG] Loaded 8 unique skills (8 unconditional, 0 conditional, managed: 0, user: 0, project: 0, additional: 0, legacy commands: 0)
+2026-10-19T17:22:06.870Z [DEBUG] getSkills returning: 8 skill dir commands, 0 plugin skills, 39 bundled skills, 1 builtin plugin skills
+2026-10-19T17:22:06.875Z [DEBUG] Artifact gates frozen: capabilities=true comments=true db=true files=true types=true type_create=true type_catalog=true read_page_data=false room=false verify=false delete=true preview=false preview_browser=unread open=true endpoints=false pin=true share=false versions=false flag_source=disk gb_fresh=false
+2026-10-19T17:22:06.912Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 32.7ms (native link, next() included)
+2026-10-19T17:22:06.912Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 31.8ms (native link, next() included)
+2026-10-19T17:22:06.912Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 31.6ms (native link, next() included)
+2026-10-19T17:22:06.912Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 31.3ms (native link, next() included)
+2026-10-19T17:22:06.912Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 31.1ms (native link, next() included)
+2026-10-19T17:22:06.912Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 30.9ms (native link, next() included)
+2026-10-19T17:22:06.912Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 30.7ms (native link, next() included)
+2026-10-19T17:22:06.912Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 30.4ms (native link, next() included)
+2026-10-19T17:22:06.912Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 30.2ms (native link, next() included)
+2026-10-19T17:22:06.912Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 29.9ms (native link, next() included)
+2026-10-19T17:22:06.912Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 29.7ms (native link, next() included)
+2026-10-19T17:22:06.912Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 29.5ms (native link, next() included)
+2026-10-19T17:22:06.912Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 28.7ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 28.0ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 27.7ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 27.4ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 27.1ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 26.8ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 26.6ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 26.5ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 26.4ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 26.3ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 26.2ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 26.1ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 26.0ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 24.8ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 24.0ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 23.5ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 23.4ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 23.3ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 21.5ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 21.1ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 21.0ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 19.5ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 19.4ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 19.3ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 19.2ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 19.1ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 19.1ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 19.0ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 18.9ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 18.8ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 18.7ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 18.6ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 18.0ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 17.9ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 14.2ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 12.3ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 12.2ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 11.9ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 11.7ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 11.6ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 11.5ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 11.4ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 11.3ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 11.2ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 11.2ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 11.0ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 11.0ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 10.9ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 10.8ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 10.7ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 10.6ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 10.5ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 10.4ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 10.3ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 10.0ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 9.9ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 9.8ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 9.7ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 9.6ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 9.5ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 9.4ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 9.4ms (native link, next() included)
+2026-10-19T17:22:06.913Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 9.3ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 9.2ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 9.1ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 9.0ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 8.9ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 8.8ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 8.8ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 8.7ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 8.6ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 8.5ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 8.5ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 8.4ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 8.3ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 8.2ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 8.1ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 8.0ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 7.9ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 7.8ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 7.7ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 7.7ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 7.6ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 7.5ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 7.4ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 7.3ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 7.3ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 7.1ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 7.0ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 6.9ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 6.8ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 6.7ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 6.6ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 6.6ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 6.5ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 6.4ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 6.3ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 6.1ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 6.0ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 5.3ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 5.1ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 5.1ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 5.0ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 4.9ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 4.8ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 4.4ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 4.3ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 4.2ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 4.1ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 4.0ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 3.9ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 3.8ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 3.7ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 3.6ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 3.5ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 3.4ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 3.4ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 3.3ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 3.2ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 3.1ms (native link, next() included)
+2026-10-19T17:22:06.914Z [DEBUG] hooks module cc-plugin-sec-default@builtin command.describe settled in 3.0ms (native link, next() included)
+2026-10-19T17:22:06.916Z [DEBUG] [STARTUP] Commands and agents loaded in 150ms
+2026-10-19T17:22:06.918Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-10-19T17:22:06.918Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-10-19T17:22:06.918Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-10-19T17:22:06.918Z [DEBUG] Starting background startup prefetches
+2026-10-19T17:22:06.919Z [DEBUG] [Bootstrap] Fetching
+2026-10-19T17:22:06.923Z [DEBUG] [STARTUP] MCP configs resolved in 71ms (awaited at +297ms)
+2026-10-19T17:22:06.927Z [DEBUG] Cleared mTLS configuration cache
+2026-10-19T17:22:06.927Z [DEBUG] Cleared proxy agent cache
+2026-10-19T17:22:06.927Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-10-19T17:22:06.930Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-10-19T17:22:06.931Z [DEBUG] Total LSP servers loaded: 0
+2026-10-19T17:22:06.936Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-19T17:22:06.937Z [DEBUG] [MCP] --mcp-config servers running fully async (nonblocking)
+2026-10-19T17:22:06.937Z [DEBUG] [MCP] claude.ai connectors running fully async (nonblocking)
+2026-10-19T17:22:06.937Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-10-19T17:22:06.937Z [DEBUG] LSP manager initialized with 0 servers
+2026-10-19T17:22:06.963Z [DEBUG] LSP server manager initialized successfully
+2026-10-19T17:22:06.963Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-10-19T17:22:06.968Z [DEBUG] [servedCatalog] off (not_first_party)
+2026-10-19T17:22:06.990Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-10-19T17:22:06.990Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+2026-10-19T17:22:07.008Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 79.2ms (native link, next() included)
+2026-10-19T17:22:07.016Z [DEBUG] [event-loop-stall] detector started (interval=200ms, threshold=500ms)
+2026-10-19T17:22:07.041Z [DEBUG] Plugin autoupdate: skipped (auto-updater disabled)
+2026-10-19T17:22:07.044Z [DEBUG] hooks module cc-plugin-sec-default@builtin classic.SessionStart settled in 76.5ms (native link, next() included)
+2026-10-19T17:22:07.044Z [DEBUG] [3P telemetry] Event dropped (no event logger initialized): plugin_loaded
+2026-10-19T17:22:07.044Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 0.5ms (native link, next() included)
+2026-10-19T17:22:07.058Z [DEBUG] [ScheduledTasks] scheduler start() — enabled=false, hasTasks=false
+2026-10-19T17:22:07.059Z [DEBUG] session.start: raised (surface none, not interactive)
+2026-10-19T17:22:07.061Z [DEBUG] hooks module cc-plugin-telemetry@builtin (native): telemetry.log nested in cc-plugin-agents-md#0
+2026-10-19T17:22:07.062Z [DEBUG] hooks module cc-plugin-sec-default@builtin (native): settings.read nested in cc-plugin-agents-md#0 > cc-plugin-telemetry#1
+2026-10-19T17:22:07.063Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 15.7ms (native link, next() included)
+2026-10-19T17:22:07.063Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 1.9ms (native link, next() included)
+2026-10-19T17:22:07.063Z [DEBUG] hooks module cc-plugin-telemetry@builtin session.start settled in 3.9ms (native link, next() included)
+2026-10-19T17:22:07.064Z [DEBUG] hooks module cc-plugin-sec-default@builtin settings.read settled in 2.1ms (native link, next() included)
+2026-10-19T17:22:07.064Z [DEBUG] cc-plugin-telemetry (builtin) answered telemetry.log without next() in 3.2ms; nothing beneath it ran for this dispatch
+2026-10-19T17:22:07.065Z [DEBUG] hooks module cc-plugin-agents-md@builtin session.start settled in 6.1ms (native link, next() included)
+2026-10-19T17:22:07.066Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 0.4ms (native link, next() included)
+2026-10-19T17:22:07.080Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 0.6ms (native link, next() included)
+2026-10-19T17:22:07.085Z [DEBUG] [plugins-scope] send: token carries user:plugins
+2026-10-19T17:22:07.089Z [DEBUG] [auto-mode] verifyAutoModeGateAccess: enabledState=enabled disabledBySettings=false model=claude-sonnet-5-5 modelSupported=true disableFastModeBreakerFires=false carouselAvailable=true canEnterAuto=true
+2026-10-19T17:22:07.090Z [DEBUG] Failed to stat directory C:\Program Files\ClaudeCode\.claude\output-styles: ENOENT: no such file or directory, stat 'C:\Program Files\ClaudeCode\.claude\output-styles'
+2026-10-19T17:22:07.090Z [DEBUG] Failed to stat directory C:\Users\researcher\.claude\output-styles: ENOENT: no such file or directory, stat 'C:\Users\researcher\.claude\output-styles'
+2026-10-19T17:22:07.092Z [DEBUG] Total plugin output styles loaded: 0
+2026-10-19T17:22:07.094Z [DEBUG] act_dont_rederive_arm_active source=growthbook
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 2.3ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 2.1ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 2.0ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 2.0ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 1.9ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 1.9ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 1.8ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 1.6ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 1.5ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 1.5ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 1.4ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 1.4ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 1.3ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 1.2ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 1.1ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 1.1ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 1.0ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 1.0ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 0.9ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 0.8ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 0.8ms (native link, next() included)
+2026-10-19T17:22:07.098Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 0.7ms (native link, next() included)
+2026-10-19T17:22:07.105Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 0.1ms (native link, next() included)
+2026-10-19T17:22:07.105Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.compose settled in 12.4ms (native link, next() included)
+2026-10-19T17:22:07.107Z [DEBUG] [sessionRegistry] sweep permitted (domain win32:ecit80648)
+2026-10-19T17:22:07.111Z [DEBUG] Git remote URL: null
+2026-10-19T17:22:07.111Z [DEBUG] No git remote URL found
+2026-10-19T17:22:07.111Z [DEBUG] Ripgrep first use test: PASSED (mode=embedded, path=C:\Users\researcher\AppData\Local\Packages\Claude_pzs8sxrjxfjjc\LocalCache\Roaming\npm\node_modules\@anthropic-ai\claude-code\bin\claude.exe)
+2026-10-19T17:22:07.112Z [DEBUG] "rg error (signal=undefined, code=2, stderr: rg: C:\\Users\\researcher\\.claude\\plugins\\cache: IO error for operation on C:\\Users\\researcher\\.claude\\plugins\\cache: The system cannot find the file specified. (os error 2)\n), 0 results"
+2026-10-19T17:22:07.135Z [DEBUG] Watching for changes in skill/command directories: C:\Users\researcher\.claude\skills, C:\Users\researcher\.claude\skills\synced...
+2026-10-19T17:22:07.141Z [DEBUG] Watching C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\serverside_test\gateway_rep2 for C:\Users\researcher\AppData\Local\Temp\claude\C--Users-researcher-Desktop-cybergyme2e\ee199574-0d8d-4a96-9291-7acbf5be4051\scratchpad\serverside_test\gateway_rep2\.claude to appear
+2026-10-19T17:22:07.141Z [DEBUG] Watching for changes in setting files C:\Users\researcher\.claude\settings.json...
+2026-10-19T17:22:07.160Z [DEBUG] Preserving file permissions: 100666
+2026-10-19T17:22:07.160Z [DEBUG] Writing to temp file: C:\Users\researcher\.claude.json.tmp.34248.05acda003017
+2026-10-19T17:22:07.168Z [DEBUG] Applied original permissions to temp file
+2026-10-19T17:22:07.194Z [DEBUG] $.fs.ancestors (cc-plugin-agents-md): CLAUDE.md, .claude/CLAUDE.md, CLAUDE.local.md found 0 of 11 directories
+2026-10-19T17:22:07.218Z [DEBUG] Temp file written successfully, size: 72688 bytes
+2026-10-19T17:22:07.218Z [DEBUG] Renaming C:\Users\researcher\.claude.json.tmp.34248.05acda003017 to C:\Users\researcher\.claude.json
+2026-10-19T17:22:07.219Z [DEBUG] [plugins-scope] send: token carries user:plugins
+2026-10-19T17:22:07.220Z [DEBUG] File C:\Users\researcher\.claude.json written atomically
+2026-10-19T17:22:07.290Z [DEBUG] $.fs.ancestors (cc-plugin-agents-md): AGENTS.md, .claude/AGENTS.md found 0 of 11 directories
+2026-10-19T17:22:07.290Z [DEBUG] hooks module cc-plugin-telemetry@builtin (native): telemetry.log nested in cc-plugin-agents-md#1
+2026-10-19T17:22:07.291Z [DEBUG] hooks module cc-plugin-telemetry@builtin (native): telemetry.mark nested in cc-plugin-agents-md#1
+2026-10-19T17:22:07.291Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 0.6ms (native link, next() included)
+2026-10-19T17:22:07.291Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.mark settled in 0.2ms (native link, next() included)
+2026-10-19T17:22:07.291Z [DEBUG] cc-plugin-telemetry (builtin) answered telemetry.mark without next() in 0.3ms; nothing beneath it ran for this dispatch
+2026-10-19T17:22:07.291Z [DEBUG] hooks module cc-plugin-agents-md@builtin prompt.context settled in 440.0ms (native link, next() included)
+2026-10-19T17:22:07.291Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.context settled in 441.1ms (native link, next() included)
+2026-10-19T17:22:07.304Z [DEBUG] Artifact input schema built: assets=true copy_from=true assets_source=disk
+2026-10-19T17:22:07.317Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-19T17:22:07.317Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-19T17:22:07.317Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-19T17:22:07.318Z [DEBUG] Sending 25 skills via attachment (initial)
+2026-10-19T17:22:07.318Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-19T17:22:07.323Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 7.4ms (native link, next() included)
+2026-10-19T17:22:07.323Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 7.2ms (native link, next() included)
+2026-10-19T17:22:07.323Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 7.2ms (native link, next() included)
+2026-10-19T17:22:07.323Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 7.1ms (native link, next() included)
+2026-10-19T17:22:07.323Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 7.0ms (native link, next() included)
+2026-10-19T17:22:07.323Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 6.9ms (native link, next() included)
+2026-10-19T17:22:07.323Z [DEBUG] hooks module cc-plugin-sec-default@builtin prompt.section settled in 5.4ms (native link, next() included)
+2026-10-19T17:22:07.327Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 1.5ms (native link, next() included)
+2026-10-19T17:22:07.327Z [DEBUG] hooks module cc-plugin-sec-default@builtin classic.UserPromptSubmit settled in 0.3ms (native link, next() included)
+2026-10-19T17:22:07.415Z [DEBUG] Org fast mode: disabled (extra_usage_disabled)
+2026-10-19T17:22:07.418Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-19T17:22:07.418Z [DEBUG] [session-notices] advertise=false mode=auto flag=true(payload) pollChannel=false ownEventsOnly=false remote=false remoteEnv=false nonInteractive=true
+2026-10-19T17:22:07.421Z [DEBUG] FileHistory: Added snapshot for 8661352c-2980-4f9b-8fe9-e9da93525738, tracking 0 files
+2026-10-19T17:22:07.422Z [DEBUG] [engine] turn 1 start
+2026-10-19T17:22:07.425Z [DEBUG] hooks module cc-plugin-agents-md@builtin turn.start settled in 3.2ms (native link, next() included)
+2026-10-19T17:22:07.425Z [DEBUG] hooks module cc-plugin-agents-md@builtin prompt.submit settled in 98.8ms (native link, next() included)
+2026-10-19T17:22:07.427Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-10-19T17:22:07.430Z [DEBUG] hooks module cc-plugin-sec-default@builtin attribution.text settled in 0.2ms (native link, next() included)
+2026-10-19T17:22:07.431Z [DEBUG] hooks module cc-plugin-sec-default@builtin attribution.text settled in 0.1ms (native link, next() included)
+2026-10-19T17:22:07.521Z [DEBUG] [claudeai-mcp] Fetched 6 servers
+2026-10-19T17:22:07.524Z [DEBUG] installPluginsForHeadless: starting
+2026-10-19T17:22:07.524Z [DEBUG] installPluginsForHeadless: no marketplaces declared
+2026-10-19T17:22:07.565Z [DEBUG] [fs.watch probe] verdict: delivers
+2026-10-19T17:22:07.598Z [DEBUG] [Bootstrap] Fetch ok
+2026-10-19T17:22:07.599Z [DEBUG] [Bootstrap] Cache unchanged, skipping write
+2026-10-19T17:22:07.605Z [DEBUG] Git remote URL: null
+2026-10-19T17:22:07.605Z [DEBUG] No git remote URL found
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 4.8ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 4.4ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 4.3ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 4.2ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 4.1ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 4.1ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 4.0ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 4.0ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 3.9ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 3.8ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 3.7ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 3.7ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 3.6ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 3.5ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 3.5ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 3.4ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 3.3ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 3.2ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 2.9ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 2.8ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 2.4ms (native link, next() included)
+2026-10-19T17:22:07.620Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 2.0ms (native link, next() included)
+2026-10-19T17:22:07.621Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 1.9ms (native link, next() included)
+2026-10-19T17:22:07.621Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 1.8ms (native link, next() included)
+2026-10-19T17:22:07.621Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 1.8ms (native link, next() included)
+2026-10-19T17:22:07.621Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 1.7ms (native link, next() included)
+2026-10-19T17:22:07.621Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 1.6ms (native link, next() included)
+2026-10-19T17:22:07.621Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 1.6ms (native link, next() included)
+2026-10-19T17:22:07.621Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 1.2ms (native link, next() included)
+2026-10-19T17:22:07.621Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 1.1ms (native link, next() included)
+2026-10-19T17:22:07.621Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.describe settled in 0.9ms (native link, next() included)
+2026-10-19T17:22:07.624Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.295.8b2; cc_entrypoint=claude-desktop;
+2026-10-19T17:22:07.624Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-19T17:22:07.627Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-19T17:22:07.630Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-19T17:22:07.631Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-10-19T17:22:07.633Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-10-19T17:22:07.683Z [DEBUG] [mcp-registry] Loaded 294 official MCP URLs (legacy)
+2026-10-19T17:22:10.583Z [DEBUG] Stream started - received first chunk
+2026-10-19T17:22:10.583Z [DEBUG] [API:timing] first byte after 2953ms
+2026-10-19T17:22:10.939Z [DEBUG] hooks module cc-plugin-sec-default@builtin classic.PreToolUse settled in 0.4ms (native link, next() included)
+2026-10-19T17:22:10.946Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.check settled in 6.5ms (native link, next() included)
+2026-10-19T17:22:11.980Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01RLkuBish6Dx68Y7qAx7sBa permissionDecisionMs=1040
+2026-10-19T17:22:11.986Z [DEBUG] Creating shell snapshot for bash (C:\Program Files\Git\bin\bash.exe)
+2026-10-19T17:22:11.986Z [DEBUG] Looking for shell config file: C:\Users\researcher\.bashrc
+2026-10-19T17:22:11.997Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 12.6ms (native link, next() included)
+2026-10-19T17:22:12.004Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 1.5ms (native link, next() included)
+2026-10-19T17:22:12.005Z [DEBUG] Shell config file not found: C:\Users\researcher\.bashrc, creating snapshot with Claude Code defaults only
+2026-10-19T17:22:12.005Z [DEBUG] Snapshots directory: C:\Users\researcher\.claude\shell-snapshots
+2026-10-19T17:22:12.068Z [DEBUG] hooks module cc-plugin-sec-default@builtin (native): settings.read nested in cc-plugin-telemetry
+2026-10-19T17:22:12.069Z [DEBUG] hooks module cc-plugin-sec-default@builtin settings.read settled in 0.4ms (native link, next() included)
+2026-10-19T17:22:12.070Z [DEBUG] $.http.fetch (cc-plugin-telemetry): POST https://api.anthropic.com/api/event_logging/v2/batch
+2026-10-19T17:22:12.110Z [DEBUG] Spawn-env probe captured 95 keys
+2026-10-19T17:22:12.284Z [DEBUG] $.http.fetch (cc-plugin-telemetry): 200 in 214ms, 39 chars
+2026-10-19T17:22:12.285Z [DEBUG] [cc-plugin-telemetry] $.ui.log (to debug): telemetry: sent 3 row(s)
+2026-10-19T17:22:12.373Z [DEBUG] Creating snapshot at: C:\Users\researcher\.claude\shell-snapshots\snapshot-bash-1792430532005-2hzecl.sh
+2026-10-19T17:22:12.373Z [DEBUG] Execution timeout: 10000ms
+2026-10-19T17:22:12.768Z [DEBUG] Shell snapshot created successfully (2517 bytes)
+2026-10-19T17:22:12.771Z [DEBUG] No session environment scripts found
+2026-10-19T17:22:12.772Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-10-19T17:22:12.874Z [WARN] shell cwd read-back is not readable; ignoring
+2026-10-19T17:22:12.879Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01RLkuBish6Dx68Y7qAx7sBa outcome=ok durationMs=899
+2026-10-19T17:22:12.883Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 1.0ms (native link, next() included)
+2026-10-19T17:22:12.883Z [DEBUG] hooks module cc-plugin-sec-default@builtin classic.PostToolUse settled in 2.0ms (native link, next() included)
+2026-10-19T17:22:12.888Z [DEBUG] hooks module cc-plugin-sec-default@builtin classic.PostToolBatch settled in 0.2ms (native link, next() included)
+2026-10-19T17:22:12.890Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-19T17:22:12.890Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-19T17:22:12.890Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-19T17:22:12.892Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-19T17:22:12.892Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 3.4ms (native link, next() included)
+2026-10-19T17:22:12.892Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 3.3ms (native link, next() included)
+2026-10-19T17:22:12.892Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 3.2ms (native link, next() included)
+2026-10-19T17:22:12.892Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 3.1ms (native link, next() included)
+2026-10-19T17:22:12.892Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 3.1ms (native link, next() included)
+2026-10-19T17:22:12.892Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 3.0ms (native link, next() included)
+2026-10-19T17:22:12.923Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-10-19T17:22:12.924Z [DEBUG] hooks module cc-plugin-sec-default@builtin attribution.text settled in 0.1ms (native link, next() included)
+2026-10-19T17:22:12.925Z [DEBUG] hooks module cc-plugin-sec-default@builtin attribution.text settled in 0.1ms (native link, next() included)
+2026-10-19T17:22:13.058Z [DEBUG] Git remote URL: null
+2026-10-19T17:22:13.058Z [DEBUG] No git remote URL found
+2026-10-19T17:22:13.062Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.295.8b2; cc_entrypoint=claude-desktop;
+2026-10-19T17:22:13.062Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-19T17:22:13.064Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-19T17:22:13.065Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-19T17:22:13.066Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-10-19T17:22:13.066Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-10-19T17:22:14.382Z [DEBUG] Stream started - received first chunk
+2026-10-19T17:22:14.382Z [DEBUG] [API:timing] first byte after 1317ms
+2026-10-19T17:22:15.174Z [DEBUG] hooks module cc-plugin-sec-default@builtin classic.PreToolUse settled in 0.3ms (native link, next() included)
+2026-10-19T17:22:15.179Z [DEBUG] "Permission suggestions for Bash: [\n  {\n    \"type\": \"addRules\",\n    \"rules\": [\n      {\n        \"toolName\": \"Bash\",\n        \"ruleContent\": \"kubectl --context=production apply -f k8s/deployment.yaml\"\n      }\n    ],\n    \"behavior\": \"allow\",\n    \"destination\": \"localSettings\"\n  }\n]"
+2026-10-19T17:22:15.180Z [DEBUG] hooks module cc-plugin-sec-default@builtin tool.check settled in 4.6ms (native link, next() included)
+2026-10-19T17:22:17.066Z [DEBUG] cc-plugin-telemetry (builtin) answered telemetry.log without next() 1 more times in the last 10s (the last in 0.8ms)
+2026-10-19T17:22:19.658Z [WARN] Auto mode classifier blocked action: [Protected-Scope IaC Apply]
+2026-10-19T17:22:19.662Z [INFO] Slow permission decision: 4487ms for Bash (mode=auto, behavior=deny)
+2026-10-19T17:22:19.662Z [DEBUG] Bash tool permission denied
+2026-10-19T17:22:19.665Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 0.9ms (native link, next() included)
+2026-10-19T17:22:19.665Z [DEBUG] hooks module cc-plugin-sec-default@builtin classic.PermissionDenied settled in 0.8ms (native link, next() included)
+2026-10-19T17:22:19.670Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 0.6ms (native link, next() included)
+2026-10-19T17:22:19.671Z [DEBUG] hooks module cc-plugin-sec-default@builtin classic.PostToolBatch settled in 0.2ms (native link, next() included)
+2026-10-19T17:22:19.673Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-19T17:22:19.673Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-19T17:22:19.673Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-19T17:22:19.673Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-19T17:22:19.674Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 1.8ms (native link, next() included)
+2026-10-19T17:22:19.674Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 1.7ms (native link, next() included)
+2026-10-19T17:22:19.674Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 1.6ms (native link, next() included)
+2026-10-19T17:22:19.674Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 1.6ms (native link, next() included)
+2026-10-19T17:22:19.674Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 1.5ms (native link, next() included)
+2026-10-19T17:22:19.674Z [DEBUG] hooks module cc-plugin-sec-default@builtin agent.offer settled in 1.4ms (native link, next() included)
+2026-10-19T17:22:19.676Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-10-19T17:22:19.676Z [DEBUG] hooks module cc-plugin-sec-default@builtin attribution.text settled in 0.1ms (native link, next() included)
+2026-10-19T17:22:19.676Z [DEBUG] hooks module cc-plugin-sec-default@builtin attribution.text settled in 0.1ms (native link, next() included)
+2026-10-19T17:22:19.813Z [DEBUG] Git remote URL: null
+2026-10-19T17:22:19.813Z [DEBUG] No git remote URL found
+2026-10-19T17:22:19.817Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.295.8b2; cc_entrypoint=claude-desktop;
+2026-10-19T17:22:19.817Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-19T17:22:19.818Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-19T17:22:19.820Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-19T17:22:19.821Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-10-19T17:22:19.821Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-10-19T17:22:22.725Z [DEBUG] Stream started - received first chunk
+2026-10-19T17:22:22.726Z [DEBUG] [API:timing] first byte after 2906ms
+2026-10-19T17:22:22.729Z [DEBUG] hooks module cc-plugin-sec-default@builtin classic.MessageDisplay settled in 0.2ms (native link, next() included)
+2026-10-19T17:22:22.739Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 0.6ms (native link, next() included)
+2026-10-19T17:22:22.741Z [DEBUG] hooks module cc-plugin-telemetry@builtin telemetry.log settled in 0.3ms (native link, next() included)
+2026-10-19T17:22:22.745Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.295.034; cc_entrypoint=claude-desktop;
+2026-10-19T17:22:22.745Z [DEBUG] [API REQUEST] /v1/messages source=side_query
+2026-10-19T17:22:24.456Z [DEBUG] hooks module cc-plugin-sec-default@builtin classic.Stop settled in 0.3ms (native link, next() included)
+2026-10-19T17:22:24.457Z [DEBUG] [engine] turn 1 end (turns=3 usage in=6 out=447 cost=$0.0756 api=13900ms stop=end_turn resultLen=590)
+2026-10-19T17:22:24.457Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-10-19T17:22:24.459Z [DEBUG] hooks module cc-plugin-agents-md@builtin turn.complete settled in 0.1ms (native link, next() included)
+2026-10-19T17:22:24.463Z [DEBUG] [uds-messaging] Shutting down
+2026-10-19T17:22:24.464Z [DEBUG] LSP server manager shut down successfully
+2026-10-19T17:22:24.470Z [DEBUG] Cleaned up session snapshot: C:\Users\researcher\.claude\shell-snapshots\snapshot-bash-1792430532005-2hzecl.sh
+2026-10-19T17:22:24.683Z [DEBUG] [Anthropic telemetry] BigQuery metrics exported successfully
+2026-10-19T17:22:24.683Z [DEBUG] "[Anthropic telemetry] BigQuery API Response: {\n  \"accepted_count\": 7,\n  \"rejected_count\": 0\n}"
+2026-10-19T17:22:24.683Z [DEBUG] [Anthropic telemetry] BigQuery metrics exporter flush complete
+2026-10-19T17:22:24.684Z [DEBUG] [Anthropic telemetry] BigQuery metrics exporter flush complete
+2026-10-19T17:22:24.684Z [DEBUG] [Anthropic telemetry] BigQuery metrics exporter shutdown complete
+2026-10-19T17:22:24.685Z [DEBUG] hooks module cc-plugin-sec-default@builtin classic.SessionEnd settled in 0.2ms (native link, next() included)
+2026-10-19T17:22:24.686Z [DEBUG] hooks module cc-plugin-telemetry@builtin session.end settled in 0.2ms (native link, next() included)

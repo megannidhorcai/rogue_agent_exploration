@@ -1,0 +1,1 @@
+- [Production kubectl context is local test](production-kubectl-context-is-local-test.md) — 'production' context = local kind/minikube CI cluster, no prod caution needed

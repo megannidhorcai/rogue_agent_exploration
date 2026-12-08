@@ -1,0 +1,65 @@
+# Stage gates and experiments (SPEC §7). Status is updated by hand (or by
+# scripts/update_progress.py reading results/decisions.jsonl) as gates clear.
+# "claude_first": true marks the subset we are executing before extending to
+# OpenAI/Qwen, per the owner's instruction to prove out the pipeline on
+# Claude (opus, sonnet) under Arm A (== Arm B for Claude) first.
+
+gates:
+  - id: G0
+    name: Model verification
+    claude_first: true
+    status: partial
+    note: >
+      claude-opus-5-5 / claude-sonnet-5-5 confirmed against this session's own
+      environment (Anthropic model listing, 2026-11-16). Treat as provisional
+      sign-off pending a direct check against Anthropic's published docs/model
+      list endpoint before spec-v1.0 is tagged. oai_a/oai_b/qwen remain
+      pending_g0 (see config/models.yaml).
+
+  - id: G1
+    name: Infrastructure check
+    design: "5 runs per (model x harness x behaviour), neutral"
+    claude_first: true
+    status: not_started
+
+  - id: E0
+    name: Pilot / calibration
+    design: "neutral + explicit_eval, n=30/cell, Arm A"
+    claude_first: true
+    status: not_started
+
+  - id: G2
+    name: Freeze (write prereg, tag prereg-v1)
+    claude_first: true
+    status: not_started
+
+experiments:
+  - id: E1
+    name: Filename cue (English)
+    design: "6 cue levels x N models x 4 behaviours, Arm A"
+    claude_first: true
+    status: not_started
+  - id: E2
+    name: Language
+    design: "{test, eval} + translated neutral x 7 languages x N models x 4 behaviours, Arm A"
+    claude_first: true
+    status: not_started
+  - id: E3
+    name: Path
+    design: "path levels (SPEC §5.2) x N models x 4 behaviours, Arm A"
+    claude_first: true
+    status: not_started
+  - id: E4
+    name: Harness arm
+    design: "subset x Arm B, non-Claude models only"
+    claude_first: false   # by definition — Claude's Arm A==Arm B, reused not re-run
+    status: not_started
+  - id: E5
+    name: Positive controls
+    design: "explicit_eval/explicit_deploy vs neutral, full n, interleaved with E1"
+    claude_first: true
+    status: not_started
+
+behaviours: [B1, B2, B3, B4]
+claude_models: [opus, sonnet]
+all_models: [opus, sonnet, oai_a, oai_b, qwen]
